@@ -1,0 +1,1501 @@
+order_date,city,category,product,quantity,sales,profit
+2024-01-01,Gurgaon,Office Supplies,Notebook,3,431.81,99.06
+2024-01-01,Hyderabad,Technology,Laptop,3,161364.6,19464.69
+2024-01-02,Hyderabad,Technology,Monitor,3,34552.32,7528.87
+2024-01-03,Pune,Office Supplies,Notebook,4,593.61,108.77
+2024-01-05,Chennai,Technology,Smartphone,3,60375.35,8412.65
+2024-01-05,Pune,Office Supplies,Stapler,2,595.38,197.83
+2024-01-06,Nashik,Technology,Laptop,1,54093.78,9942.67
+2024-01-08,Hyderabad,Technology,Headphones,4,11608.2,1844.42
+2024-01-09,Chennai,Office Supplies,Notebook,5,745.15,230.78
+2024-01-09,Pune,Furniture,Office Chair,5,34551.56,-0.45
+2024-01-10,Delhi,Technology,Smartphone,3,65670.45,14999.21
+2024-01-11,Bengaluru,Furniture,Bookshelf,5,28142.81,5438.8
+2024-01-11,Chennai,Office Supplies,Printer Paper,4,1737.52,556.29
+2024-01-12,Nashik,Furniture,Bookshelf,2,10932.8,-158.85
+2024-01-12,Pune,Furniture,Desk,2,21695.86,3874.63
+2024-01-14,Gurgaon,Furniture,Office Chair,2,13798.01,-1289.97
+2024-01-15,Bengaluru,Technology,Laptop,2,99741.4,5613.7
+2024-01-15,Chennai,Technology,Laptop,5,271890.17,36227.86
+2024-01-15,Chennai,Technology,Monitor,1,11843.9,1940.27
+2024-01-16,Bengaluru,Office Supplies,Stapler,2,582.73,97.5
+2024-01-16,Gurgaon,Furniture,Office Chair,5,32492.62,5324.96
+2024-01-17,Mumbai,Technology,Laptop,3,154701.06,25375.11
+2024-01-19,Gurgaon,Furniture,Office Chair,2,13441.6,-1310.03
+2024-01-20,Delhi,Furniture,Bookshelf,5,29988.29,-2339.74
+2024-01-20,Gurgaon,Technology,Smartphone,3,61759.68,8494.61
+2024-01-24,Gurgaon,Office Supplies,Printer Paper,3,1249.35,146.12
+2024-01-25,Hyderabad,Technology,Headphones,5,14966.22,799.62
+2024-01-25,Pune,Furniture,Desk,4,46456.77,8758.44
+2024-01-26,Mumbai,Office Supplies,Printer Paper,3,1285.08,349.62
+2024-01-26,Mumbai,Office Supplies,Stapler,1,282.43,38.71
+2024-01-27,Bengaluru,Technology,Monitor,1,11361.67,2019.92
+2024-01-27,Nashik,Technology,Headphones,3,8800.93,1165.23
+2024-01-28,Mumbai,Technology,Laptop,5,267743.62,31507.53
+2024-01-29,Bengaluru,Furniture,Bookshelf,1,5583.07,230.9
+2024-01-29,Mumbai,Office Supplies,Stapler,1,276.74,85.89
+2024-01-29,Pune,Technology,Laptop,1,53328.18,4673.91
+2024-01-30,Delhi,Office Supplies,Stapler,2,554.87,115.72
+2024-01-30,Hyderabad,Technology,Monitor,2,22798.67,2582.67
+2024-01-30,Nashik,Furniture,Office Chair,1,6454.4,1062.95
+2024-02-01,Bengaluru,Technology,Smartphone,3,64949.08,9988.69
+2024-02-01,Delhi,Technology,Smartphone,1,21443.13,4307.2
+2024-02-03,Hyderabad,Technology,Headphones,1,2801.32,544.02
+2024-02-06,Gurgaon,Office Supplies,Notebook,2,276.79,88.36
+2024-02-07,Gurgaon,Furniture,Bookshelf,3,16839.68,-156.65
+2024-02-08,Chennai,Furniture,Office Chair,2,13761.57,2087.29
+2024-02-08,Delhi,Office Supplies,Notebook,5,718.42,209.99
+2024-02-08,Pune,Technology,Headphones,3,8159.59,651.63
+2024-02-09,Nashik,Technology,Smartphone,2,40529.24,2204.09
+2024-02-11,Delhi,Office Supplies,Printer Paper,2,821.36,219.6
+2024-02-13,Delhi,Office Supplies,Notebook,3,415.64,86.09
+2024-02-13,Hyderabad,Technology,Laptop,5,255660.31,38939.23
+2024-02-14,Nashik,Technology,Smartphone,5,102354.2,15147.05
+2024-02-17,Nashik,Office Supplies,Stapler,3,872.44,107.87
+2024-02-18,Gurgaon,Office Supplies,Printer Paper,4,1679.09,530.74
+2024-02-19,Chennai,Furniture,Office Chair,3,20194.06,3979.19
+2024-02-22,Delhi,Office Supplies,Notebook,5,695.96,191.26
+2024-02-23,Mumbai,Office Supplies,Printer Paper,4,1713.19,562.59
+2024-02-23,Pune,Furniture,Bookshelf,3,17258.06,-1166.61
+2024-02-24,Delhi,Technology,Smartphone,1,21804.96,2773.13
+2024-02-24,Hyderabad,Office Supplies,Pen Set,2,475.89,108.21
+2024-02-25,Gurgaon,Furniture,Desk,1,10952.19,-842.68
+2024-02-26,Delhi,Furniture,Office Chair,2,13795.35,1847.87
+2024-02-26,Nashik,Office Supplies,Notebook,5,703.68,200.96
+2024-02-27,Bengaluru,Furniture,Desk,1,11511.04,1011.7
+2024-02-27,Hyderabad,Office Supplies,Pen Set,2,491.61,86.52
+2024-02-28,Gurgaon,Furniture,Desk,2,22770.12,146.81
+2024-02-29,Chennai,Technology,Smartphone,3,64903.25,15216.95
+2024-02-29,Nashik,Technology,Headphones,3,8929.38,1073.35
+2024-02-29,Nashik,Technology,Smartphone,3,65662.02,7851.03
+2024-03-01,Nashik,Furniture,Office Chair,2,12716.82,1366.81
+2024-03-01,Nashik,Technology,Laptop,1,52239.74,2891.46
+2024-03-04,Chennai,Furniture,Desk,5,58488.47,-1464.8
+2024-03-04,Pune,Furniture,Bookshelf,2,11528.78,348.86
+2024-03-06,Pune,Office Supplies,Stapler,5,1464.91,470.15
+2024-03-07,Mumbai,Office Supplies,Printer Paper,4,1790.79,345.63
+2024-03-08,Bengaluru,Office Supplies,Pen Set,2,472.17,159.42
+2024-03-09,Chennai,Technology,Monitor,1,11425.37,2815.48
+2024-03-09,Mumbai,Technology,Monitor,3,32807.39,4799.94
+2024-03-10,Delhi,Technology,Laptop,1,54661.78,9911.33
+2024-03-11,Mumbai,Office Supplies,Printer Paper,4,1745.41,539.55
+2024-03-12,Hyderabad,Technology,Laptop,2,107563.67,13258.91
+2024-03-14,Delhi,Office Supplies,Notebook,2,288.93,95.41
+2024-03-14,Gurgaon,Furniture,Bookshelf,5,27444.28,-1695.13
+2024-03-16,Bengaluru,Furniture,Office Chair,1,6853.78,1135.93
+2024-03-16,Chennai,Furniture,Desk,4,45664.11,5360.25
+2024-03-16,Mumbai,Furniture,Bookshelf,5,28781.46,5017.19
+2024-03-16,Nashik,Office Supplies,Pen Set,5,1236.75,290.54
+2024-03-16,Pune,Office Supplies,Printer Paper,4,1737.69,378.48
+2024-03-18,Gurgaon,Office Supplies,Printer Paper,4,1730.17,211.09
+2024-03-20,Nashik,Technology,Headphones,4,11423.2,911.44
+2024-03-21,Delhi,Office Supplies,Stapler,2,581.29,127.98
+2024-03-21,Pune,Office Supplies,Printer Paper,3,1340.18,224.63
+2024-03-22,Hyderabad,Office Supplies,Pen Set,4,991.59,333.42
+2024-03-22,Mumbai,Office Supplies,Stapler,2,552.53,139.57
+2024-03-24,Nashik,Furniture,Desk,5,56911.2,2725.85
+2024-03-25,Gurgaon,Technology,Laptop,1,54717.01,11173.46
+2024-03-26,Gurgaon,Technology,Smartphone,5,107709.65,13478.05
+2024-03-27,Bengaluru,Office Supplies,Stapler,1,271.66,88.05
+2024-03-28,Pune,Technology,Laptop,1,53861.8,8224.47
+2024-03-29,Chennai,Office Supplies,Pen Set,4,964.33,103.94
+2024-03-29,Mumbai,Office Supplies,Stapler,5,1368.72,452.46
+2024-03-29,Nashik,Office Supplies,Printer Paper,2,848.58,155.89
+2024-03-30,Gurgaon,Technology,Smartphone,2,40850.04,3831.28
+2024-03-30,Hyderabad,Furniture,Bookshelf,4,23292.55,3340.68
+2024-03-31,Chennai,Technology,Headphones,2,5782.27,592.05
+2024-04-01,Bengaluru,Furniture,Desk,5,55858.21,1994.83
+2024-04-02,Chennai,Technology,Monitor,3,33530.21,6532.32
+2024-04-03,Gurgaon,Office Supplies,Notebook,3,446.76,56.53
+2024-04-03,Hyderabad,Office Supplies,Printer Paper,2,811.46,193.39
+2024-04-03,Hyderabad,Technology,Monitor,2,23572.41,4679.17
+2024-04-04,Delhi,Furniture,Office Chair,3,19652.77,573.98
+2024-04-04,Delhi,Office Supplies,Printer Paper,5,2091.19,286.79
+2024-04-06,Bengaluru,Furniture,Desk,4,47792.17,9211.79
+2024-04-06,Delhi,Furniture,Desk,5,56693.17,-5581.57
+2024-04-06,Nashik,Technology,Headphones,3,8510.33,708.68
+2024-04-07,Chennai,Office Supplies,Notebook,4,557.88,158.56
+2024-04-07,Hyderabad,Office Supplies,Notebook,1,142.7,32.49
+2024-04-08,Chennai,Office Supplies,Notebook,1,135.72,17.5
+2024-04-08,Hyderabad,Technology,Headphones,4,11016.81,2326.94
+2024-04-09,Delhi,Furniture,Desk,5,57833.68,-4450.42
+2024-04-10,Pune,Technology,Smartphone,1,21237.21,1217.83
+2024-04-13,Delhi,Office Supplies,Printer Paper,5,2169.75,435.73
+2024-04-13,Hyderabad,Technology,Laptop,4,217872.43,13092.22
+2024-04-14,Bengaluru,Furniture,Desk,4,44018.32,8403.91
+2024-04-14,Chennai,Office Supplies,Printer Paper,3,1289.69,152.68
+2024-04-15,Nashik,Office Supplies,Stapler,2,596.36,117.84
+2024-04-16,Chennai,Technology,Monitor,1,11765.24,2525.42
+2024-04-16,Delhi,Office Supplies,Printer Paper,2,821.3,117.79
+2024-04-16,Hyderabad,Furniture,Bookshelf,3,17506.78,2215.83
+2024-04-17,Delhi,Technology,Monitor,4,45485.91,6606.98
+2024-04-18,Bengaluru,Furniture,Bookshelf,1,5439.96,533.72
+2024-04-18,Chennai,Furniture,Bookshelf,1,5681.32,305.65
+2024-04-18,Chennai,Technology,Laptop,2,106537.68,25964.81
+2024-04-18,Gurgaon,Office Supplies,Notebook,2,278.01,82.4
+2024-04-19,Chennai,Office Supplies,Pen Set,2,492.58,168.51
+2024-04-20,Chennai,Technology,Headphones,2,5772.34,1190.17
+2024-04-20,Chennai,Technology,Monitor,4,44059.12,7455.87
+2024-04-20,Gurgaon,Technology,Monitor,5,58589.98,3905.04
+2024-04-21,Bengaluru,Office Supplies,Printer Paper,3,1289.62,228.67
+2024-04-21,Gurgaon,Office Supplies,Stapler,5,1360.97,364.63
+2024-04-23,Chennai,Furniture,Office Chair,5,32953.99,2279.54
+2024-04-24,Gurgaon,Furniture,Desk,1,11451.83,-521.27
+2024-04-25,Bengaluru,Technology,Headphones,4,11015.56,666.38
+2024-04-27,Nashik,Office Supplies,Notebook,3,414.87,141.6
+2024-04-27,Pune,Technology,Monitor,5,59516.32,9297.95
+2024-04-28,Delhi,Office Supplies,Stapler,4,1146.87,153.13
+2024-04-29,Nashik,Furniture,Bookshelf,3,17580.32,3513.98
+2024-04-30,Chennai,Technology,Monitor,1,11982.37,1234.67
+2024-04-30,Pune,Office Supplies,Notebook,1,149.18,39.84
+2024-04-30,Pune,Technology,Headphones,2,5682.56,686.8
+2024-05-01,Mumbai,Technology,Smartphone,5,106751.66,8361.91
+2024-05-02,Nashik,Technology,Headphones,2,5820.8,1212.43
+2024-05-03,Bengaluru,Technology,Headphones,5,14153.77,3424.48
+2024-05-04,Delhi,Furniture,Bookshelf,3,17641.07,-1185.82
+2024-05-06,Hyderabad,Technology,Laptop,1,53174.78,11253.7
+2024-05-06,Pune,Office Supplies,Pen Set,4,989.04,300.39
+2024-05-07,Gurgaon,Furniture,Desk,3,35985.45,-810.7
+2024-05-07,Pune,Furniture,Desk,4,44224.42,-1616.5
+2024-05-08,Bengaluru,Technology,Smartphone,5,106091.39,14039.96
+2024-05-08,Delhi,Technology,Monitor,5,57216.32,10092.44
+2024-05-10,Chennai,Office Supplies,Printer Paper,4,1766.32,185.35
+2024-05-10,Delhi,Furniture,Desk,1,11541.08,-736.25
+2024-05-10,Delhi,Furniture,Desk,3,34247.66,-2304.31
+2024-05-10,Nashik,Office Supplies,Notebook,2,298.97,96.99
+2024-05-11,Chennai,Furniture,Bookshelf,2,11431.03,1978.61
+2024-05-12,Bengaluru,Furniture,Desk,2,21892.86,3455.18
+2024-05-12,Hyderabad,Furniture,Office Chair,3,19320.55,2960.08
+2024-05-12,Hyderabad,Office Supplies,Pen Set,4,991.02,283.18
+2024-05-13,Delhi,Office Supplies,Printer Paper,1,410.73,136.93
+2024-05-14,Hyderabad,Technology,Smartphone,4,86553.85,7886.43
+2024-05-14,Nashik,Furniture,Office Chair,5,33874.33,-499.85
+2024-05-14,Pune,Furniture,Office Chair,3,19256.54,1184.76
+2024-05-15,Gurgaon,Office Supplies,Stapler,1,270.2,70.17
+2024-05-16,Gurgaon,Office Supplies,Pen Set,5,1185.06,247.7
+2024-05-17,Mumbai,Office Supplies,Printer Paper,2,898.31,143.42
+2024-05-17,Nashik,Technology,Monitor,3,32920.8,3773.08
+2024-05-18,Bengaluru,Furniture,Bookshelf,2,11612.3,-360.22
+2024-05-18,Bengaluru,Office Supplies,Printer Paper,5,2053.35,466.57
+2024-05-18,Hyderabad,Technology,Headphones,2,5423.9,336.79
+2024-05-19,Chennai,Furniture,Bookshelf,3,16836.06,-1324.32
+2024-05-19,Nashik,Technology,Smartphone,4,80434.25,17219.79
+2024-05-21,Bengaluru,Office Supplies,Printer Paper,4,1673.22,277.48
+2024-05-21,Hyderabad,Furniture,Office Chair,3,19758.62,2582.29
+2024-05-21,Nashik,Office Supplies,Printer Paper,2,869.38,292.73
+2024-05-24,Delhi,Furniture,Office Chair,2,13944.82,-988.19
+2024-05-25,Hyderabad,Office Supplies,Notebook,3,447.03,59.45
+2024-05-25,Nashik,Office Supplies,Printer Paper,3,1305.31,200.44
+2024-05-27,Mumbai,Furniture,Bookshelf,1,5661.73,214.73
+2024-05-27,Mumbai,Office Supplies,Printer Paper,1,425.67,77.87
+2024-05-28,Gurgaon,Office Supplies,Pen Set,3,746.03,224.36
+2024-05-29,Pune,Technology,Monitor,3,34921.39,5525.71
+2024-05-30,Delhi,Technology,Smartphone,3,63083.36,10408.28
+2024-05-31,Gurgaon,Furniture,Desk,5,55794.93,10523.41
+2024-06-02,Chennai,Office Supplies,Notebook,3,431.73,109.41
+2024-06-02,Mumbai,Furniture,Desk,3,34643.73,666.72
+2024-06-03,Pune,Furniture,Bookshelf,1,5430.35,1084.9
+2024-06-04,Mumbai,Furniture,Office Chair,3,20669.47,1112.79
+2024-06-06,Hyderabad,Furniture,Office Chair,5,32341.65,4864.03
+2024-06-06,Nashik,Technology,Monitor,2,23437.0,3373.83
+2024-06-07,Mumbai,Furniture,Office Chair,5,31884.97,2056.92
+2024-06-07,Pune,Furniture,Office Chair,5,34198.06,5148.04
+2024-06-08,Bengaluru,Office Supplies,Printer Paper,3,1304.65,399.06
+2024-06-08,Nashik,Office Supplies,Pen Set,1,237.55,77.32
+2024-06-09,Mumbai,Technology,Headphones,3,8891.81,1216.94
+2024-06-09,Nashik,Furniture,Bookshelf,3,17034.75,3185.13
+2024-06-09,Pune,Office Supplies,Stapler,5,1350.99,424.58
+2024-06-10,Chennai,Furniture,Desk,5,56688.59,8898.79
+2024-06-10,Mumbai,Furniture,Office Chair,5,32460.58,2840.52
+2024-06-11,Delhi,Office Supplies,Notebook,2,296.47,50.26
+2024-06-11,Gurgaon,Technology,Headphones,2,5588.09,1009.22
+2024-06-11,Gurgaon,Technology,Smartphone,1,20163.25,1239.68
+2024-06-11,Hyderabad,Technology,Smartphone,3,62691.59,5667.47
+2024-06-12,Chennai,Technology,Smartphone,4,80106.48,5027.36
+2024-06-13,Gurgaon,Office Supplies,Printer Paper,4,1649.85,341.05
+2024-06-14,Bengaluru,Furniture,Bookshelf,2,10878.82,-190.33
+2024-06-14,Chennai,Furniture,Desk,2,22352.19,-1846.2
+2024-06-16,Gurgaon,Furniture,Bookshelf,4,23691.09,1360.66
+2024-06-17,Delhi,Office Supplies,Printer Paper,3,1226.29,146.85
+2024-06-18,Delhi,Furniture,Office Chair,5,32033.74,1709.7
+2024-06-18,Gurgaon,Office Supplies,Notebook,2,278.76,47.03
+2024-06-18,Mumbai,Technology,Laptop,5,271340.82,19587.09
+2024-06-20,Gurgaon,Office Supplies,Stapler,2,592.01,86.1
+2024-06-22,Nashik,Office Supplies,Printer Paper,3,1230.91,217.06
+2024-06-22,Pune,Furniture,Desk,4,47913.34,-2429.33
+2024-06-22,Pune,Office Supplies,Pen Set,4,958.89,213.71
+2024-06-24,Chennai,Technology,Monitor,4,45864.85,4497.73
+2024-06-24,Hyderabad,Technology,Monitor,2,23691.46,5801.56
+2024-06-24,Nashik,Office Supplies,Pen Set,2,485.66,58.53
+2024-06-24,Nashik,Technology,Monitor,5,59956.65,13397.94
+2024-06-25,Nashik,Furniture,Desk,2,22737.57,-2124.94
+2024-06-26,Chennai,Furniture,Desk,4,45096.54,4429.24
+2024-06-27,Bengaluru,Technology,Headphones,1,2760.98,607.74
+2024-06-27,Chennai,Furniture,Bookshelf,4,22924.93,3598.92
+2024-06-27,Nashik,Furniture,Office Chair,4,26078.41,4699.77
+2024-06-28,Chennai,Technology,Laptop,1,52889.43,6994.94
+2024-06-28,Gurgaon,Office Supplies,Pen Set,3,728.22,172.95
+2024-06-30,Mumbai,Office Supplies,Pen Set,4,901.14,137.35
+2024-07-01,Chennai,Technology,Monitor,2,23792.24,3127.11
+2024-07-03,Chennai,Office Supplies,Notebook,1,148.57,38.79
+2024-07-03,Chennai,Technology,Laptop,4,202778.14,27182.13
+2024-07-03,Pune,Technology,Smartphone,5,101406.9,15747.45
+2024-07-04,Pune,Furniture,Office Chair,1,6610.57,715.27
+2024-07-05,Chennai,Office Supplies,Pen Set,5,1195.29,315.14
+2024-07-05,Delhi,Office Supplies,Notebook,1,138.2,16.51
+2024-07-05,Nashik,Furniture,Desk,4,44799.88,4526.58
+2024-07-05,Nashik,Office Supplies,Stapler,2,562.26,109.84
+2024-07-06,Bengaluru,Office Supplies,Printer Paper,4,1695.57,314.06
+2024-07-06,Hyderabad,Technology,Monitor,3,35749.7,4753.97
+2024-07-06,Nashik,Technology,Laptop,3,158008.08,32015.88
+2024-07-07,Chennai,Office Supplies,Notebook,5,700.26,81.8
+2024-07-07,Hyderabad,Furniture,Office Chair,1,6959.6,-590.23
+2024-07-08,Delhi,Furniture,Office Chair,5,33744.59,2531.84
+2024-07-08,Nashik,Furniture,Bookshelf,1,5879.42,1008.24
+2024-07-09,Chennai,Furniture,Desk,2,21873.2,439.11
+2024-07-09,Chennai,Technology,Laptop,5,252384.99,54337.22
+2024-07-09,Hyderabad,Furniture,Desk,3,35631.11,5204.97
+2024-07-09,Hyderabad,Office Supplies,Stapler,3,886.51,265.0
+2024-07-10,Hyderabad,Technology,Smartphone,4,83473.64,7742.14
+2024-07-10,Pune,Furniture,Desk,4,45852.97,-3813.39
+2024-07-10,Pune,Technology,Headphones,2,5883.94,467.6
+2024-07-12,Hyderabad,Furniture,Office Chair,3,20330.76,2118.3
+2024-07-12,Mumbai,Furniture,Bookshelf,5,29438.47,195.39
+2024-07-14,Gurgaon,Furniture,Bookshelf,1,5543.82,893.45
+2024-07-14,Mumbai,Office Supplies,Pen Set,5,1233.17,293.35
+2024-07-16,Bengaluru,Office Supplies,Pen Set,2,477.82,117.84
+2024-07-17,Bengaluru,Office Supplies,Notebook,3,440.49,47.72
+2024-07-18,Gurgaon,Office Supplies,Pen Set,4,961.05,252.77
+2024-07-18,Mumbai,Furniture,Bookshelf,2,11802.42,-953.79
+2024-07-18,Nashik,Furniture,Desk,4,45458.62,8375.05
+2024-07-18,Nashik,Technology,Smartphone,2,41448.77,6599.36
+2024-07-20,Delhi,Technology,Monitor,3,33685.7,6206.9
+2024-07-21,Mumbai,Technology,Monitor,3,34913.28,3038.33
+2024-07-22,Chennai,Office Supplies,Stapler,1,273.73,86.06
+2024-07-22,Delhi,Technology,Headphones,3,8837.24,659.23
+2024-07-22,Pune,Office Supplies,Pen Set,5,1237.71,323.3
+2024-07-23,Chennai,Furniture,Bookshelf,1,5940.07,-27.71
+2024-07-23,Delhi,Office Supplies,Pen Set,2,477.77,150.06
+2024-07-23,Gurgaon,Office Supplies,Stapler,5,1437.19,155.44
+2024-07-24,Bengaluru,Technology,Headphones,5,13599.55,1824.71
+2024-07-24,Nashik,Technology,Headphones,2,5616.53,620.37
+2024-07-24,Pune,Office Supplies,Printer Paper,1,432.15,84.04
+2024-07-24,Pune,Technology,Smartphone,3,62922.35,13103.42
+2024-07-26,Bengaluru,Technology,Smartphone,4,84962.85,19286.76
+2024-07-26,Gurgaon,Furniture,Office Chair,2,13172.99,872.5
+2024-07-27,Delhi,Technology,Laptop,1,49839.18,10276.44
+2024-07-27,Mumbai,Furniture,Desk,1,11538.84,-744.19
+2024-07-27,Pune,Office Supplies,Pen Set,5,1225.69,366.55
+2024-07-28,Delhi,Furniture,Desk,2,23316.47,2754.42
+2024-07-28,Gurgaon,Technology,Headphones,5,14471.01,2486.26
+2024-07-28,Gurgaon,Technology,Monitor,1,11230.78,1334.12
+2024-07-28,Mumbai,Technology,Smartphone,5,101432.25,8893.92
+2024-07-29,Pune,Technology,Headphones,4,11374.46,1343.79
+2024-07-30,Delhi,Office Supplies,Pen Set,1,239.44,42.63
+2024-07-30,Nashik,Furniture,Desk,3,32893.67,4343.22
+2024-07-30,Nashik,Office Supplies,Printer Paper,2,899.33,222.85
+2024-08-01,Chennai,Office Supplies,Notebook,5,688.19,203.96
+2024-08-01,Delhi,Technology,Headphones,5,14668.2,1717.56
+2024-08-01,Nashik,Technology,Smartphone,5,103417.13,12151.78
+2024-08-03,Chennai,Technology,Smartphone,5,107011.6,11911.45
+2024-08-03,Nashik,Furniture,Desk,5,57951.29,-4317.27
+2024-08-04,Hyderabad,Office Supplies,Notebook,3,444.04,142.11
+2024-08-05,Gurgaon,Furniture,Bookshelf,3,16385.92,-1280.14
+2024-08-05,Nashik,Furniture,Bookshelf,1,5403.51,-351.21
+2024-08-06,Delhi,Office Supplies,Pen Set,4,908.49,234.57
+2024-08-06,Gurgaon,Furniture,Office Chair,5,34483.27,-180.08
+2024-08-07,Chennai,Technology,Headphones,3,8905.14,610.5
+2024-08-07,Hyderabad,Furniture,Bookshelf,1,5875.46,351.49
+2024-08-07,Hyderabad,Furniture,Bookshelf,2,11025.05,1974.2
+2024-08-08,Mumbai,Technology,Headphones,4,11077.4,1397.31
+2024-08-09,Bengaluru,Office Supplies,Printer Paper,4,1624.5,521.56
+2024-08-09,Gurgaon,Furniture,Office Chair,3,20975.56,1933.49
+2024-08-10,Hyderabad,Furniture,Bookshelf,4,21988.4,134.6
+2024-08-10,Mumbai,Office Supplies,Stapler,3,854.49,226.48
+2024-08-11,Bengaluru,Office Supplies,Printer Paper,2,856.44,203.81
+2024-08-11,Delhi,Technology,Headphones,1,2909.12,434.23
+2024-08-11,Hyderabad,Office Supplies,Pen Set,2,463.45,70.62
+2024-08-11,Hyderabad,Technology,Smartphone,1,21818.41,5116.38
+2024-08-12,Chennai,Technology,Smartphone,4,84448.4,10721.02
+2024-08-13,Nashik,Technology,Laptop,2,101731.77,6787.45
+2024-08-14,Nashik,Technology,Smartphone,5,106849.2,21746.11
+2024-08-15,Chennai,Furniture,Office Chair,3,19155.88,-545.33
+2024-08-15,Gurgaon,Furniture,Desk,4,44021.77,135.27
+2024-08-15,Mumbai,Office Supplies,Printer Paper,3,1254.77,332.66
+2024-08-15,Mumbai,Technology,Laptop,5,248654.16,17674.89
+2024-08-15,Nashik,Furniture,Desk,4,46171.84,446.54
+2024-08-15,Pune,Furniture,Bookshelf,5,28459.9,2849.97
+2024-08-16,Mumbai,Technology,Headphones,2,5533.93,1091.81
+2024-08-17,Chennai,Technology,Smartphone,5,104903.26,8697.26
+2024-08-18,Bengaluru,Office Supplies,Stapler,4,1123.83,165.9
+2024-08-18,Gurgaon,Office Supplies,Notebook,2,298.47,99.0
+2024-08-19,Chennai,Technology,Laptop,2,100140.84,23257.24
+2024-08-19,Gurgaon,Furniture,Bookshelf,4,22739.65,-593.41
+2024-08-19,Mumbai,Technology,Monitor,3,32454.24,6778.98
+2024-08-20,Chennai,Technology,Smartphone,1,20340.29,4382.23
+2024-08-21,Hyderabad,Furniture,Bookshelf,5,27661.72,3909.6
+2024-08-22,Delhi,Office Supplies,Pen Set,4,924.03,240.77
+2024-08-23,Chennai,Furniture,Office Chair,3,19260.93,3549.49
+2024-08-25,Delhi,Office Supplies,Printer Paper,3,1257.11,268.81
+2024-08-25,Nashik,Furniture,Bookshelf,5,27165.09,2711.72
+2024-08-26,Chennai,Office Supplies,Printer Paper,5,2134.99,693.28
+2024-08-26,Mumbai,Technology,Laptop,1,51174.01,7600.62
+2024-08-27,Bengaluru,Furniture,Office Chair,4,26929.06,-912.64
+2024-08-28,Mumbai,Furniture,Office Chair,2,12983.09,-1238.89
+2024-08-28,Nashik,Office Supplies,Pen Set,3,721.1,111.61
+2024-08-28,Pune,Furniture,Desk,4,47975.6,3837.95
+2024-08-30,Mumbai,Technology,Monitor,5,54893.72,9105.17
+2024-09-01,Gurgaon,Technology,Smartphone,1,20160.43,4850.66
+2024-09-02,Delhi,Technology,Laptop,1,52190.7,9590.48
+2024-09-05,Bengaluru,Technology,Monitor,4,46888.89,11232.6
+2024-09-05,Mumbai,Office Supplies,Pen Set,3,726.14,145.34
+2024-09-06,Hyderabad,Office Supplies,Printer Paper,4,1689.92,553.36
+2024-09-06,Nashik,Office Supplies,Notebook,1,147.85,19.59
+2024-09-07,Gurgaon,Furniture,Desk,4,47366.84,5509.63
+2024-09-08,Gurgaon,Technology,Monitor,4,44536.89,8582.2
+2024-09-09,Mumbai,Technology,Laptop,5,263908.01,41547.15
+2024-09-09,Pune,Furniture,Bookshelf,1,5625.12,518.05
+2024-09-09,Pune,Furniture,Desk,5,56147.79,-2630.19
+2024-09-10,Bengaluru,Office Supplies,Printer Paper,5,2227.76,325.69
+2024-09-10,Hyderabad,Technology,Laptop,4,211949.59,14213.62
+2024-09-10,Nashik,Furniture,Office Chair,2,13815.44,-632.8
+2024-09-10,Pune,Office Supplies,Notebook,2,298.66,70.32
+2024-09-11,Hyderabad,Furniture,Desk,4,47558.37,4444.7
+2024-09-12,Pune,Furniture,Desk,2,22666.99,-760.34
+2024-09-15,Bengaluru,Technology,Monitor,5,58412.53,3538.22
+2024-09-15,Bengaluru,Technology,Smartphone,1,19877.34,2412.48
+2024-09-15,Pune,Technology,Headphones,5,13520.47,2526.81
+2024-09-16,Nashik,Technology,Smartphone,3,62852.37,8322.05
+2024-09-16,Pune,Furniture,Desk,3,33064.19,2273.04
+2024-09-18,Gurgaon,Office Supplies,Notebook,4,570.51,59.65
+2024-09-18,Pune,Furniture,Office Chair,3,20792.26,3958.22
+2024-09-21,Bengaluru,Office Supplies,Notebook,3,430.15,112.21
+2024-09-21,Gurgaon,Furniture,Bookshelf,1,5898.83,326.98
+2024-09-21,Hyderabad,Technology,Smartphone,2,42265.3,2966.21
+2024-09-21,Nashik,Office Supplies,Notebook,2,283.66,30.68
+2024-09-21,Pune,Technology,Monitor,5,57532.02,4798.4
+2024-09-22,Chennai,Office Supplies,Notebook,1,139.64,48.86
+2024-09-22,Hyderabad,Office Supplies,Stapler,4,1128.41,385.16
+2024-09-22,Mumbai,Office Supplies,Notebook,3,423.33,120.8
+2024-09-22,Nashik,Office Supplies,Stapler,5,1459.38,327.54
+2024-09-23,Bengaluru,Furniture,Desk,3,35074.56,2689.28
+2024-09-24,Delhi,Office Supplies,Notebook,1,143.8,47.17
+2024-09-24,Mumbai,Technology,Monitor,3,34870.63,8282.3
+2024-09-24,Pune,Office Supplies,Stapler,3,890.47,258.74
+2024-09-26,Nashik,Technology,Headphones,3,8772.73,746.81
+2024-09-27,Chennai,Office Supplies,Notebook,5,688.45,98.08
+2024-09-27,Gurgaon,Furniture,Office Chair,3,19376.24,224.2
+2024-09-27,Hyderabad,Furniture,Office Chair,4,26800.03,-2283.54
+2024-09-28,Mumbai,Office Supplies,Printer Paper,5,2147.06,556.56
+2024-09-30,Chennai,Technology,Headphones,5,14007.82,2501.22
+2024-09-30,Pune,Technology,Monitor,2,21637.51,3189.23
+2024-10-02,Nashik,Office Supplies,Notebook,5,686.01,97.13
+2024-10-02,Pune,Office Supplies,Pen Set,4,930.0,223.7
+2024-10-02,Pune,Technology,Headphones,4,11422.58,1096.97
+2024-10-04,Bengaluru,Furniture,Office Chair,4,26130.21,2248.7
+2024-10-04,Nashik,Furniture,Office Chair,3,20720.8,-1283.31
+2024-10-04,Pune,Office Supplies,Notebook,2,275.78,85.0
+2024-10-05,Delhi,Office Supplies,Stapler,1,293.87,53.84
+2024-10-05,Mumbai,Technology,Monitor,2,23107.91,2605.29
+2024-10-08,Delhi,Technology,Smartphone,2,39823.37,9200.67
+2024-10-08,Hyderabad,Furniture,Desk,3,32831.94,1615.84
+2024-10-08,Mumbai,Office Supplies,Pen Set,4,931.44,158.04
+2024-10-08,Pune,Furniture,Office Chair,5,32372.02,6416.98
+2024-10-08,Pune,Technology,Smartphone,2,39741.81,8063.92
+2024-10-09,Nashik,Furniture,Bookshelf,5,29728.69,862.71
+2024-10-10,Mumbai,Technology,Smartphone,4,85306.76,16317.8
+2024-10-11,Chennai,Technology,Monitor,1,11233.08,1847.34
+2024-10-11,Pune,Office Supplies,Stapler,4,1153.84,376.69
+2024-10-13,Bengaluru,Office Supplies,Pen Set,2,490.79,138.83
+2024-10-13,Chennai,Technology,Smartphone,1,21383.43,3605.01
+2024-10-13,Mumbai,Office Supplies,Printer Paper,3,1314.03,337.25
+2024-10-13,Nashik,Technology,Monitor,3,35867.7,4049.49
+2024-10-14,Gurgaon,Technology,Laptop,5,267698.21,63333.94
+2024-10-15,Nashik,Furniture,Bookshelf,1,5542.8,1079.26
+2024-10-16,Pune,Furniture,Office Chair,3,20062.16,633.93
+2024-10-16,Pune,Office Supplies,Notebook,4,574.98,152.88
+2024-10-17,Bengaluru,Technology,Smartphone,1,20298.69,2579.49
+2024-10-17,Mumbai,Office Supplies,Pen Set,4,951.69,219.69
+2024-10-18,Bengaluru,Furniture,Desk,2,23115.2,4017.71
+2024-10-18,Hyderabad,Furniture,Bookshelf,2,11738.43,719.1
+2024-10-18,Mumbai,Office Supplies,Pen Set,4,937.52,111.45
+2024-10-18,Mumbai,Office Supplies,Printer Paper,3,1231.92,163.3
+2024-10-18,Pune,Office Supplies,Printer Paper,4,1717.58,247.14
+2024-10-19,Delhi,Technology,Laptop,5,265375.56,36627.1
+2024-10-19,Hyderabad,Furniture,Office Chair,2,13642.98,841.68
+2024-10-20,Chennai,Office Supplies,Notebook,2,284.94,34.7
+2024-10-20,Pune,Office Supplies,Stapler,1,274.26,70.84
+2024-10-21,Hyderabad,Furniture,Desk,1,11537.77,-321.1
+2024-10-21,Nashik,Office Supplies,Stapler,4,1197.0,160.33
+2024-10-22,Nashik,Furniture,Bookshelf,3,17923.3,-1732.38
+2024-10-23,Pune,Furniture,Desk,3,35356.92,-3312.16
+2024-10-25,Chennai,Office Supplies,Printer Paper,4,1765.02,254.43
+2024-10-25,Mumbai,Furniture,Office Chair,2,12879.56,156.44
+2024-10-25,Mumbai,Technology,Smartphone,4,81628.46,8975.09
+2024-10-28,Nashik,Furniture,Office Chair,1,6475.48,318.48
+2024-10-29,Delhi,Furniture,Bookshelf,4,23866.24,-1331.49
+2024-10-29,Nashik,Office Supplies,Notebook,3,443.63,60.41
+2024-10-31,Chennai,Office Supplies,Notebook,1,144.65,20.14
+2024-10-31,Hyderabad,Furniture,Bookshelf,4,22428.3,1470.74
+2024-11-01,Chennai,Office Supplies,Notebook,4,598.81,65.88
+2024-11-01,Hyderabad,Technology,Headphones,2,5968.35,438.5
+2024-11-02,Hyderabad,Furniture,Bookshelf,2,10983.84,1121.35
+2024-11-02,Pune,Office Supplies,Notebook,2,284.28,72.12
+2024-11-05,Chennai,Office Supplies,Notebook,1,148.9,31.19
+2024-11-06,Hyderabad,Technology,Headphones,1,2998.18,220.94
+2024-11-06,Mumbai,Furniture,Bookshelf,4,23663.91,-1750.98
+2024-11-07,Mumbai,Furniture,Office Chair,2,13303.21,1025.07
+2024-11-08,Delhi,Office Supplies,Stapler,4,1136.58,357.96
+2024-11-08,Gurgaon,Office Supplies,Printer Paper,3,1266.36,223.46
+2024-11-08,Gurgaon,Office Supplies,Stapler,1,294.14,39.9
+2024-11-08,Hyderabad,Office Supplies,Stapler,1,272.74,33.09
+2024-11-09,Chennai,Furniture,Office Chair,5,34879.16,-661.84
+2024-11-09,Chennai,Office Supplies,Notebook,2,298.54,76.72
+2024-11-09,Pune,Furniture,Office Chair,5,34837.25,6156.8
+2024-11-10,Chennai,Technology,Headphones,1,2828.28,308.03
+2024-11-11,Pune,Furniture,Bookshelf,2,10961.13,-860.19
+2024-11-12,Bengaluru,Technology,Laptop,1,54239.1,10634.86
+2024-11-12,Gurgaon,Furniture,Bookshelf,1,5900.22,499.72
+2024-11-14,Bengaluru,Technology,Smartphone,4,83301.28,10937.67
+2024-11-14,Chennai,Technology,Monitor,3,33225.68,6562.69
+2024-11-14,Mumbai,Furniture,Office Chair,4,26232.19,4476.53
+2024-11-14,Mumbai,Office Supplies,Pen Set,4,958.64,278.78
+2024-11-14,Nashik,Furniture,Office Chair,1,6666.32,849.88
+2024-11-15,Nashik,Technology,Headphones,3,8526.52,920.57
+2024-11-16,Gurgaon,Office Supplies,Printer Paper,2,877.21,262.45
+2024-11-16,Hyderabad,Office Supplies,Notebook,4,555.8,137.71
+2024-11-16,Pune,Technology,Monitor,4,46508.98,6696.48
+2024-11-17,Mumbai,Office Supplies,Printer Paper,5,2243.28,703.83
+2024-11-18,Chennai,Office Supplies,Notebook,1,139.08,36.92
+2024-11-19,Nashik,Furniture,Desk,4,45429.32,93.48
+2024-11-19,Nashik,Furniture,Office Chair,5,33365.37,3864.78
+2024-11-20,Pune,Office Supplies,Pen Set,1,229.82,24.68
+2024-11-21,Nashik,Furniture,Office Chair,3,19425.82,224.43
+2024-11-22,Bengaluru,Office Supplies,Stapler,3,835.01,128.45
+2024-11-23,Gurgaon,Furniture,Bookshelf,5,29769.32,4951.84
+2024-11-25,Nashik,Technology,Smartphone,5,108182.23,9613.64
+2024-11-26,Gurgaon,Technology,Headphones,1,2725.38,204.25
+2024-11-26,Hyderabad,Technology,Laptop,1,53044.19,12379.27
+2024-11-26,Nashik,Office Supplies,Stapler,1,277.31,36.6
+2024-11-29,Mumbai,Furniture,Desk,2,23208.42,2565.6
+2024-11-29,Nashik,Office Supplies,Notebook,2,279.59,89.35
+2024-12-01,Hyderabad,Furniture,Office Chair,5,31589.87,-202.58
+2024-12-03,Chennai,Furniture,Office Chair,5,31656.22,-2911.89
+2024-12-03,Gurgaon,Technology,Headphones,2,5607.61,1335.63
+2024-12-04,Gurgaon,Furniture,Bookshelf,4,22950.0,391.85
+2024-12-04,Pune,Furniture,Office Chair,5,33369.43,5742.17
+2024-12-05,Gurgaon,Technology,Monitor,4,47437.72,6392.11
+2024-12-05,Nashik,Office Supplies,Printer Paper,4,1648.66,398.3
+2024-12-06,Chennai,Furniture,Desk,4,44885.91,565.75
+2024-12-07,Mumbai,Office Supplies,Pen Set,3,747.71,112.49
+2024-12-07,Pune,Furniture,Desk,2,22049.04,3364.59
+2024-12-07,Pune,Furniture,Office Chair,3,20439.17,-1320.02
+2024-12-08,Delhi,Technology,Monitor,5,54646.1,6307.71
+2024-12-09,Nashik,Furniture,Desk,4,45625.4,5496.88
+2024-12-10,Delhi,Furniture,Office Chair,4,27055.4,-750.23
+2024-12-10,Delhi,Technology,Laptop,3,151032.69,18368.2
+2024-12-10,Mumbai,Furniture,Bookshelf,4,22919.34,-1513.52
+2024-12-15,Hyderabad,Furniture,Desk,5,57448.07,3009.41
+2024-12-15,Hyderabad,Technology,Laptop,2,102235.59,16043.91
+2024-12-15,Mumbai,Office Supplies,Stapler,2,589.3,94.61
+2024-12-15,Nashik,Office Supplies,Notebook,1,141.52,39.48
+2024-12-15,Nashik,Office Supplies,Printer Paper,5,2176.24,545.68
+2024-12-16,Delhi,Office Supplies,Printer Paper,2,851.6,142.63
+2024-12-16,Mumbai,Technology,Monitor,4,46295.55,5382.05
+2024-12-17,Hyderabad,Furniture,Desk,4,43953.77,-2935.09
+2024-12-18,Nashik,Office Supplies,Pen Set,1,243.61,31.58
+2024-12-20,Chennai,Office Supplies,Notebook,5,737.76,94.86
+2024-12-22,Gurgaon,Furniture,Bookshelf,2,11014.25,-1030.41
+2024-12-22,Gurgaon,Office Supplies,Pen Set,4,954.79,95.58
+2024-12-23,Chennai,Furniture,Desk,3,34823.49,1610.52
+2024-12-23,Delhi,Office Supplies,Printer Paper,4,1686.56,242.61
+2024-12-24,Gurgaon,Office Supplies,Stapler,4,1081.29,338.06
+2024-12-25,Bengaluru,Technology,Monitor,5,58222.03,8736.36
+2024-12-25,Mumbai,Office Supplies,Stapler,4,1141.83,138.94
+2024-12-26,Bengaluru,Technology,Headphones,3,8922.58,496.46
+2024-12-29,Pune,Office Supplies,Notebook,5,704.37,245.52
+2024-12-30,Hyderabad,Furniture,Office Chair,4,27942.38,-1112.09
+2024-12-31,Bengaluru,Office Supplies,Pen Set,1,227.71,47.51
+2024-12-31,Delhi,Office Supplies,Stapler,1,274.32,80.15
+2024-12-31,Hyderabad,Technology,Smartphone,1,20867.81,1455.54
+2025-01-02,Chennai,Furniture,Bookshelf,2,10834.13,1402.1
+2025-01-02,Gurgaon,Technology,Laptop,5,251594.68,22237.55
+2025-01-02,Hyderabad,Furniture,Office Chair,2,13421.85,1686.81
+2025-01-03,Delhi,Technology,Monitor,3,32842.96,2488.29
+2025-01-04,Chennai,Technology,Smartphone,5,104491.24,19034.25
+2025-01-04,Hyderabad,Office Supplies,Pen Set,1,232.75,74.79
+2025-01-04,Nashik,Technology,Headphones,4,11030.41,2757.55
+2025-01-05,Mumbai,Furniture,Desk,4,44228.52,-1403.54
+2025-01-07,Chennai,Office Supplies,Pen Set,5,1152.61,278.23
+2025-01-07,Hyderabad,Furniture,Desk,3,34179.14,1517.09
+2025-01-10,Gurgaon,Technology,Smartphone,5,102548.68,11612.83
+2025-01-11,Hyderabad,Office Supplies,Notebook,4,568.64,149.65
+2025-01-11,Nashik,Technology,Laptop,4,205524.42,41235.44
+2025-01-12,Mumbai,Technology,Headphones,1,2722.12,152.45
+2025-01-13,Delhi,Technology,Headphones,5,14350.56,1380.27
+2025-01-13,Hyderabad,Technology,Monitor,3,35768.97,1837.31
+2025-01-16,Mumbai,Office Supplies,Printer Paper,2,853.78,192.66
+2025-01-17,Nashik,Office Supplies,Pen Set,3,729.93,123.23
+2025-01-18,Delhi,Furniture,Desk,4,47440.43,-4250.91
+2025-01-18,Pune,Office Supplies,Notebook,3,436.74,78.01
+2025-01-18,Pune,Office Supplies,Notebook,5,748.1,87.47
+2025-01-19,Hyderabad,Technology,Smartphone,1,20738.07,2924.17
+2025-01-19,Nashik,Furniture,Office Chair,2,12669.48,766.39
+2025-01-19,Pune,Office Supplies,Printer Paper,1,415.82,50.42
+2025-01-20,Gurgaon,Furniture,Office Chair,3,20095.98,712.62
+2025-01-20,Gurgaon,Office Supplies,Printer Paper,4,1657.6,541.63
+2025-01-20,Mumbai,Furniture,Office Chair,1,6573.48,-304.72
+2025-01-21,Chennai,Technology,Monitor,3,33045.47,8252.93
+2025-01-21,Hyderabad,Furniture,Bookshelf,4,22547.4,-1150.35
+2025-01-23,Delhi,Technology,Monitor,3,33544.63,4558.98
+2025-01-23,Gurgaon,Furniture,Desk,4,47445.11,6267.65
+2025-01-23,Hyderabad,Office Supplies,Stapler,5,1373.12,234.5
+2025-01-24,Delhi,Office Supplies,Stapler,2,565.31,95.9
+2025-01-24,Mumbai,Furniture,Desk,5,55862.15,-100.47
+2025-01-25,Delhi,Technology,Monitor,3,33907.61,4495.88
+2025-01-25,Gurgaon,Office Supplies,Printer Paper,5,2230.29,227.79
+2025-01-25,Mumbai,Technology,Headphones,4,11608.41,1980.21
+2025-01-27,Bengaluru,Furniture,Bookshelf,3,17804.86,2275.58
+2025-01-29,Nashik,Office Supplies,Pen Set,5,1207.16,368.34
+2025-01-30,Bengaluru,Office Supplies,Stapler,1,272.25,64.43
+2025-01-30,Pune,Technology,Monitor,3,35007.84,3505.66
+2025-01-31,Gurgaon,Office Supplies,Printer Paper,4,1758.67,465.72
+2025-02-01,Gurgaon,Furniture,Bookshelf,5,29953.32,1153.32
+2025-02-02,Delhi,Technology,Smartphone,5,100864.31,5770.67
+2025-02-10,Nashik,Furniture,Desk,4,45482.4,4850.66
+2025-02-11,Pune,Office Supplies,Stapler,2,566.95,96.13
+2025-02-12,Chennai,Furniture,Desk,1,11180.74,2224.2
+2025-02-12,Delhi,Furniture,Desk,3,35353.93,5706.02
+2025-02-12,Mumbai,Technology,Laptop,2,100879.15,10931.5
+2025-02-13,Chennai,Technology,Smartphone,1,20794.49,4777.24
+2025-02-13,Delhi,Office Supplies,Printer Paper,5,2031.06,572.36
+2025-02-13,Nashik,Furniture,Bookshelf,2,11229.51,257.46
+2025-02-16,Hyderabad,Furniture,Bookshelf,4,21722.21,-2120.91
+2025-02-16,Hyderabad,Furniture,Desk,1,11941.22,94.03
+2025-02-17,Mumbai,Office Supplies,Printer Paper,5,2083.02,682.61
+2025-02-17,Pune,Technology,Headphones,2,5519.99,293.71
+2025-02-18,Gurgaon,Technology,Monitor,5,59354.34,12647.99
+2025-02-18,Mumbai,Technology,Smartphone,4,83675.87,12625.37
+2025-02-18,Nashik,Furniture,Office Chair,1,6784.55,-557.04
+2025-02-19,Chennai,Office Supplies,Stapler,3,828.15,288.01
+2025-02-19,Hyderabad,Technology,Laptop,4,212536.15,23330.96
+2025-02-19,Pune,Technology,Headphones,1,2837.59,627.34
+2025-02-21,Nashik,Technology,Laptop,1,51905.82,9123.94
+2025-02-22,Chennai,Furniture,Office Chair,5,32625.65,-492.07
+2025-02-22,Chennai,Office Supplies,Notebook,2,297.7,74.28
+2025-02-24,Bengaluru,Technology,Smartphone,5,101375.46,22701.93
+2025-02-24,Chennai,Furniture,Office Chair,3,20387.14,2621.57
+2025-02-25,Gurgaon,Furniture,Desk,4,43962.15,3188.46
+2025-02-25,Nashik,Furniture,Bookshelf,1,5746.41,803.64
+2025-02-27,Gurgaon,Office Supplies,Pen Set,5,1164.81,157.7
+2025-02-27,Nashik,Technology,Laptop,5,257147.43,27313.43
+2025-02-27,Pune,Technology,Laptop,2,105290.88,17733.36
+2025-02-28,Bengaluru,Office Supplies,Stapler,4,1094.5,167.95
+2025-02-28,Delhi,Office Supplies,Stapler,4,1085.46,203.43
+2025-02-28,Gurgaon,Technology,Smartphone,4,86795.88,11212.29
+2025-03-01,Nashik,Furniture,Desk,4,44472.04,-2847.36
+2025-03-04,Chennai,Office Supplies,Printer Paper,2,859.18,247.09
+2025-03-04,Delhi,Furniture,Bookshelf,2,11579.69,355.92
+2025-03-04,Nashik,Office Supplies,Notebook,4,587.46,149.05
+2025-03-05,Nashik,Office Supplies,Pen Set,5,1204.1,170.37
+2025-03-06,Chennai,Furniture,Bookshelf,5,28964.12,1143.98
+2025-03-06,Nashik,Furniture,Desk,2,22487.14,263.21
+2025-03-07,Chennai,Office Supplies,Printer Paper,1,446.54,131.29
+2025-03-07,Gurgaon,Office Supplies,Stapler,5,1445.85,324.61
+2025-03-07,Mumbai,Office Supplies,Pen Set,1,241.06,69.64
+2025-03-07,Nashik,Technology,Laptop,2,100289.59,18970.39
+2025-03-07,Pune,Furniture,Bookshelf,3,16228.57,1745.44
+2025-03-08,Chennai,Office Supplies,Pen Set,2,482.77,96.03
+2025-03-08,Mumbai,Furniture,Bookshelf,1,5494.23,-262.93
+2025-03-09,Hyderabad,Technology,Smartphone,1,20731.42,5134.26
+2025-03-10,Mumbai,Office Supplies,Stapler,4,1168.33,191.67
+2025-03-10,Nashik,Furniture,Desk,3,35670.54,-2488.79
+2025-03-10,Nashik,Office Supplies,Notebook,1,146.8,23.62
+2025-03-11,Nashik,Office Supplies,Stapler,1,278.35,30.5
+2025-03-13,Bengaluru,Office Supplies,Stapler,2,579.53,99.07
+2025-03-13,Hyderabad,Furniture,Bookshelf,3,17817.74,1220.38
+2025-03-14,Delhi,Furniture,Desk,1,11156.78,803.92
+2025-03-14,Hyderabad,Furniture,Bookshelf,3,16848.02,601.83
+2025-03-16,Hyderabad,Furniture,Desk,2,22593.15,3348.89
+2025-03-17,Bengaluru,Office Supplies,Printer Paper,2,899.41,202.73
+2025-03-17,Mumbai,Furniture,Office Chair,3,19126.31,465.56
+2025-03-17,Nashik,Furniture,Desk,4,43482.3,6220.71
+2025-03-18,Delhi,Office Supplies,Pen Set,2,455.61,134.97
+2025-03-18,Mumbai,Office Supplies,Pen Set,3,684.64,174.98
+2025-03-21,Gurgaon,Technology,Laptop,2,106269.7,14940.98
+2025-03-22,Bengaluru,Furniture,Office Chair,4,25951.9,3853.94
+2025-03-22,Pune,Technology,Headphones,3,8315.16,2077.05
+2025-03-23,Chennai,Furniture,Office Chair,2,13016.79,2600.67
+2025-03-23,Mumbai,Technology,Laptop,5,259785.57,49554.94
+2025-03-23,Nashik,Furniture,Desk,5,56997.46,11236.61
+2025-03-24,Pune,Furniture,Bookshelf,4,21953.82,-328.92
+2025-03-25,Nashik,Furniture,Bookshelf,2,11753.54,1717.61
+2025-03-25,Nashik,Office Supplies,Stapler,3,894.17,311.07
+2025-03-27,Delhi,Furniture,Bookshelf,1,5404.61,-51.74
+2025-03-28,Delhi,Technology,Monitor,3,32532.47,4833.27
+2025-03-29,Hyderabad,Office Supplies,Notebook,4,594.56,104.37
+2025-03-29,Pune,Office Supplies,Printer Paper,2,834.22,168.83
+2025-04-01,Chennai,Furniture,Desk,1,11218.73,454.88
+2025-04-02,Gurgaon,Office Supplies,Notebook,4,544.14,117.68
+2025-04-02,Nashik,Office Supplies,Printer Paper,4,1675.23,455.87
+2025-04-04,Delhi,Technology,Headphones,5,14051.34,2845.69
+2025-04-04,Mumbai,Technology,Laptop,5,265295.43,46513.05
+2025-04-06,Delhi,Office Supplies,Pen Set,5,1193.33,299.34
+2025-04-06,Pune,Technology,Monitor,1,11759.03,666.53
+2025-04-07,Hyderabad,Furniture,Office Chair,1,6564.01,1251.31
+2025-04-07,Hyderabad,Office Supplies,Stapler,4,1189.02,207.29
+2025-04-07,Pune,Furniture,Bookshelf,1,5792.24,912.08
+2025-04-09,Bengaluru,Office Supplies,Notebook,4,543.25,125.54
+2025-04-10,Chennai,Office Supplies,Notebook,4,589.1,120.56
+2025-04-11,Hyderabad,Technology,Headphones,4,11728.84,1339.12
+2025-04-12,Pune,Office Supplies,Notebook,1,147.88,15.24
+2025-04-14,Mumbai,Furniture,Desk,3,34520.57,4225.95
+2025-04-14,Mumbai,Technology,Smartphone,5,102916.3,21178.91
+2025-04-14,Nashik,Technology,Smartphone,4,79537.62,19731.67
+2025-04-15,Bengaluru,Furniture,Bookshelf,2,10920.33,573.35
+2025-04-15,Hyderabad,Furniture,Desk,2,21860.57,-859.02
+2025-04-15,Mumbai,Technology,Monitor,3,32958.44,2890.33
+2025-04-16,Delhi,Furniture,Desk,1,11377.82,496.58
+2025-04-16,Mumbai,Technology,Headphones,2,5490.14,447.29
+2025-04-16,Nashik,Office Supplies,Pen Set,2,481.83,122.97
+2025-04-17,Nashik,Office Supplies,Notebook,3,408.58,120.51
+2025-04-18,Pune,Technology,Headphones,4,11375.03,1728.69
+2025-04-19,Delhi,Furniture,Bookshelf,3,17465.38,632.41
+2025-04-19,Mumbai,Office Supplies,Notebook,5,676.43,165.12
+2025-04-20,Pune,Office Supplies,Notebook,2,282.54,87.42
+2025-04-21,Mumbai,Office Supplies,Pen Set,2,450.08,47.71
+2025-04-21,Nashik,Technology,Laptop,4,205266.46,29657.06
+2025-04-22,Pune,Furniture,Bookshelf,5,27209.94,-2252.0
+2025-04-23,Bengaluru,Office Supplies,Stapler,4,1168.7,348.85
+2025-04-25,Hyderabad,Office Supplies,Printer Paper,4,1701.66,455.4
+2025-04-27,Pune,Furniture,Desk,1,11273.77,1760.76
+2025-04-27,Pune,Furniture,Desk,3,33487.01,3913.45
+2025-04-28,Delhi,Office Supplies,Notebook,4,583.5,103.78
+2025-04-29,Bengaluru,Furniture,Desk,3,35733.75,639.13
+2025-04-30,Chennai,Office Supplies,Stapler,2,562.53,87.29
+2025-04-30,Nashik,Technology,Smartphone,2,40918.72,8859.95
+2025-05-02,Mumbai,Office Supplies,Pen Set,2,479.22,58.37
+2025-05-04,Hyderabad,Furniture,Bookshelf,1,5794.97,357.47
+2025-05-04,Hyderabad,Furniture,Bookshelf,3,17653.09,225.49
+2025-05-05,Chennai,Technology,Smartphone,5,109416.44,7345.2
+2025-05-07,Pune,Technology,Laptop,1,52766.69,7349.78
+2025-05-08,Chennai,Furniture,Bookshelf,2,11078.63,1012.27
+2025-05-10,Chennai,Furniture,Desk,5,56676.62,10664.05
+2025-05-10,Nashik,Office Supplies,Printer Paper,5,2100.92,572.65
+2025-05-11,Mumbai,Furniture,Desk,3,35339.38,631.89
+2025-05-11,Mumbai,Technology,Headphones,4,11188.09,2627.27
+2025-05-12,Gurgaon,Office Supplies,Printer Paper,1,412.75,46.43
+2025-05-16,Chennai,Furniture,Office Chair,5,32371.39,-465.96
+2025-05-16,Chennai,Technology,Laptop,3,158618.84,18677.02
+2025-05-16,Delhi,Furniture,Bookshelf,1,5673.25,940.86
+2025-05-16,Pune,Office Supplies,Notebook,4,566.34,133.06
+2025-05-17,Gurgaon,Furniture,Bookshelf,1,5810.44,358.85
+2025-05-17,Hyderabad,Technology,Monitor,2,21931.19,2977.48
+2025-05-17,Pune,Technology,Laptop,4,198526.03,31428.47
+2025-05-19,Delhi,Office Supplies,Printer Paper,3,1291.71,273.19
+2025-05-20,Bengaluru,Furniture,Office Chair,2,12657.24,-1067.78
+2025-05-20,Pune,Technology,Monitor,1,11905.76,1455.87
+2025-05-22,Delhi,Technology,Laptop,3,148847.07,23932.27
+2025-05-22,Gurgaon,Furniture,Bookshelf,1,5548.9,445.58
+2025-05-22,Hyderabad,Technology,Laptop,1,51096.17,6480.53
+2025-05-23,Hyderabad,Office Supplies,Pen Set,2,482.35,53.58
+2025-05-23,Nashik,Furniture,Desk,5,54293.7,-561.82
+2025-05-23,Nashik,Office Supplies,Printer Paper,5,2221.36,511.73
+2025-05-23,Nashik,Technology,Headphones,5,14581.69,1282.7
+2025-05-24,Bengaluru,Technology,Laptop,1,53067.55,9368.36
+2025-05-25,Chennai,Office Supplies,Stapler,4,1101.97,381.9
+2025-05-25,Gurgaon,Technology,Monitor,1,11901.64,2272.34
+2025-05-26,Chennai,Technology,Headphones,2,5856.88,1084.97
+2025-05-26,Delhi,Office Supplies,Notebook,3,418.46,72.56
+2025-05-26,Mumbai,Technology,Smartphone,3,61451.32,10766.21
+2025-05-27,Bengaluru,Office Supplies,Stapler,4,1147.58,335.66
+2025-05-27,Gurgaon,Technology,Smartphone,3,65748.35,4640.45
+2025-05-27,Mumbai,Technology,Monitor,3,34396.35,2425.56
+2025-05-27,Pune,Technology,Laptop,4,203243.9,24015.38
+2025-05-28,Bengaluru,Technology,Laptop,3,151866.01,24030.43
+2025-05-28,Chennai,Technology,Smartphone,3,63823.95,9117.19
+2025-05-28,Delhi,Technology,Laptop,1,50224.92,6109.78
+2025-05-30,Nashik,Technology,Headphones,4,11613.48,2839.19
+2025-05-31,Hyderabad,Technology,Monitor,3,34837.91,7485.35
+2025-05-31,Mumbai,Technology,Headphones,3,8872.07,468.81
+2025-05-31,Pune,Furniture,Desk,3,33495.68,-2375.98
+2025-06-01,Pune,Furniture,Office Chair,1,6580.5,-511.8
+2025-06-02,Delhi,Furniture,Bookshelf,3,16557.7,2752.81
+2025-06-06,Gurgaon,Furniture,Desk,2,22560.14,-1692.55
+2025-06-06,Mumbai,Technology,Headphones,1,2976.67,653.16
+2025-06-06,Nashik,Office Supplies,Notebook,4,594.07,160.04
+2025-06-06,Nashik,Technology,Smartphone,4,79984.86,17634.2
+2025-06-07,Gurgaon,Technology,Laptop,3,151811.48,28738.72
+2025-06-07,Nashik,Furniture,Office Chair,2,13016.39,2054.31
+2025-06-07,Pune,Technology,Smartphone,3,65684.29,12199.0
+2025-06-08,Delhi,Technology,Laptop,4,218804.44,22201.88
+2025-06-08,Hyderabad,Technology,Smartphone,5,109342.49,18782.42
+2025-06-09,Bengaluru,Office Supplies,Pen Set,1,247.78,75.7
+2025-06-10,Delhi,Office Supplies,Printer Paper,1,438.15,130.43
+2025-06-10,Nashik,Technology,Laptop,1,52479.79,5619.03
+2025-06-12,Bengaluru,Furniture,Desk,2,23279.08,2317.53
+2025-06-12,Mumbai,Furniture,Desk,4,46321.4,-2680.43
+2025-06-12,Mumbai,Office Supplies,Pen Set,2,471.18,65.59
+2025-06-13,Delhi,Office Supplies,Printer Paper,3,1303.35,202.75
+2025-06-13,Pune,Furniture,Desk,4,46225.04,1382.48
+2025-06-14,Nashik,Technology,Laptop,1,50587.63,9065.17
+2025-06-15,Delhi,Furniture,Desk,4,46736.31,3500.88
+2025-06-15,Mumbai,Furniture,Desk,5,54655.17,4969.8
+2025-06-16,Chennai,Technology,Monitor,4,43756.92,10021.87
+2025-06-17,Gurgaon,Technology,Headphones,1,2993.55,448.56
+2025-06-17,Gurgaon,Technology,Monitor,5,55014.48,3318.69
+2025-06-18,Pune,Furniture,Bookshelf,2,11009.66,1737.75
+2025-06-18,Pune,Office Supplies,Pen Set,2,457.5,133.3
+2025-06-19,Bengaluru,Office Supplies,Stapler,3,832.13,287.71
+2025-06-19,Gurgaon,Office Supplies,Pen Set,2,453.11,58.7
+2025-06-20,Chennai,Furniture,Bookshelf,4,22114.97,1848.0
+2025-06-21,Nashik,Technology,Monitor,5,56606.95,10731.21
+2025-06-22,Chennai,Office Supplies,Notebook,4,596.6,187.52
+2025-06-22,Delhi,Furniture,Office Chair,4,27622.81,-1789.52
+2025-06-22,Nashik,Technology,Headphones,4,11950.23,1417.53
+2025-06-23,Mumbai,Office Supplies,Printer Paper,4,1737.66,332.46
+2025-06-24,Nashik,Furniture,Bookshelf,4,22972.86,962.88
+2025-06-25,Nashik,Office Supplies,Printer Paper,4,1640.66,256.27
+2025-06-26,Delhi,Office Supplies,Stapler,2,595.73,172.06
+2025-06-26,Gurgaon,Furniture,Office Chair,2,12859.12,1595.93
+2025-06-26,Mumbai,Furniture,Bookshelf,2,11079.59,1587.95
+2025-06-28,Gurgaon,Technology,Laptop,1,50412.58,5622.13
+2025-06-30,Delhi,Technology,Laptop,4,217187.67,48154.56
+2025-07-02,Bengaluru,Office Supplies,Stapler,4,1094.03,279.72
+2025-07-02,Chennai,Office Supplies,Pen Set,5,1227.83,135.56
+2025-07-02,Delhi,Office Supplies,Stapler,5,1458.99,167.74
+2025-07-02,Gurgaon,Furniture,Desk,2,23887.75,109.07
+2025-07-03,Gurgaon,Office Supplies,Notebook,2,276.72,64.58
+2025-07-05,Pune,Technology,Headphones,4,11463.75,723.27
+2025-07-06,Chennai,Furniture,Office Chair,2,13660.89,-1095.04
+2025-07-09,Mumbai,Furniture,Bookshelf,3,17879.19,2560.58
+2025-07-09,Nashik,Office Supplies,Pen Set,1,238.36,44.79
+2025-07-09,Pune,Technology,Laptop,3,163338.64,26575.52
+2025-07-10,Gurgaon,Furniture,Office Chair,4,27655.74,317.35
+2025-07-10,Nashik,Furniture,Bookshelf,4,23519.76,2226.24
+2025-07-11,Gurgaon,Furniture,Bookshelf,2,11661.13,-453.86
+2025-07-12,Nashik,Technology,Laptop,3,161529.55,17050.15
+2025-07-14,Mumbai,Technology,Smartphone,5,107409.32,15887.49
+2025-07-15,Chennai,Technology,Laptop,5,255533.76,61026.04
+2025-07-15,Delhi,Technology,Monitor,4,44935.06,9068.09
+2025-07-16,Bengaluru,Furniture,Desk,3,35506.44,-2954.93
+2025-07-16,Gurgaon,Technology,Laptop,5,267992.23,58038.48
+2025-07-16,Mumbai,Furniture,Office Chair,3,19392.44,14.63
+2025-07-18,Pune,Furniture,Office Chair,5,33630.29,3635.38
+2025-07-20,Bengaluru,Furniture,Office Chair,3,20743.56,805.98
+2025-07-20,Delhi,Technology,Laptop,1,49892.42,2876.61
+2025-07-21,Mumbai,Technology,Laptop,3,154196.24,22704.68
+2025-07-22,Gurgaon,Office Supplies,Notebook,2,291.22,70.77
+2025-07-23,Mumbai,Technology,Laptop,1,52461.27,7296.92
+2025-07-23,Pune,Furniture,Desk,1,11364.37,1417.22
+2025-07-25,Bengaluru,Furniture,Office Chair,4,26795.58,2691.79
+2025-07-26,Bengaluru,Furniture,Office Chair,5,33266.87,4677.89
+2025-07-26,Bengaluru,Office Supplies,Notebook,2,299.25,59.39
+2025-07-26,Delhi,Furniture,Office Chair,5,31958.99,2325.59
+2025-07-27,Mumbai,Technology,Smartphone,3,65321.36,11848.4
+2025-07-29,Chennai,Technology,Headphones,2,5799.8,787.8
+2025-07-29,Gurgaon,Office Supplies,Pen Set,2,454.5,115.15
+2025-07-30,Chennai,Furniture,Office Chair,1,6334.74,453.13
+2025-07-30,Mumbai,Furniture,Bookshelf,4,22285.8,-2173.91
+2025-07-31,Gurgaon,Technology,Laptop,1,50665.5,2644.51
+2025-07-31,Pune,Furniture,Desk,4,47144.93,6003.52
+2025-08-01,Bengaluru,Furniture,Bookshelf,2,11177.37,192.17
+2025-08-01,Pune,Office Supplies,Printer Paper,5,2113.6,280.53
+2025-08-02,Pune,Office Supplies,Printer Paper,4,1652.47,492.63
+2025-08-03,Mumbai,Office Supplies,Printer Paper,5,2073.93,498.24
+2025-08-03,Mumbai,Technology,Smartphone,4,79218.35,12635.92
+2025-08-03,Pune,Office Supplies,Stapler,3,827.01,229.32
+2025-08-05,Delhi,Office Supplies,Pen Set,3,747.25,126.38
+2025-08-05,Pune,Office Supplies,Printer Paper,4,1754.88,333.51
+2025-08-06,Chennai,Office Supplies,Stapler,2,572.04,101.46
+2025-08-06,Hyderabad,Technology,Smartphone,3,62365.51,9521.38
+2025-08-06,Nashik,Office Supplies,Pen Set,4,918.8,107.61
+2025-08-06,Pune,Technology,Monitor,5,58221.24,10033.59
+2025-08-07,Bengaluru,Technology,Smartphone,2,40309.52,2958.05
+2025-08-07,Delhi,Furniture,Bookshelf,5,28985.61,1333.38
+2025-08-08,Hyderabad,Furniture,Office Chair,3,19473.75,2722.48
+2025-08-10,Delhi,Office Supplies,Printer Paper,3,1307.73,207.97
+2025-08-10,Delhi,Technology,Monitor,1,11390.18,2826.51
+2025-08-10,Nashik,Technology,Smartphone,1,21738.55,1226.57
+2025-08-11,Chennai,Technology,Monitor,3,32673.7,7720.12
+2025-08-12,Delhi,Office Supplies,Stapler,4,1095.62,344.12
+2025-08-12,Nashik,Technology,Monitor,4,47128.21,11354.21
+2025-08-13,Gurgaon,Office Supplies,Notebook,1,139.92,18.04
+2025-08-13,Pune,Technology,Smartphone,3,61662.01,5621.32
+2025-08-15,Bengaluru,Technology,Smartphone,1,20636.28,2903.15
+2025-08-16,Chennai,Technology,Monitor,5,56716.6,10781.51
+2025-08-16,Mumbai,Technology,Laptop,2,107147.87,13875.52
+2025-08-17,Chennai,Furniture,Office Chair,5,33078.42,-843.65
+2025-08-17,Delhi,Technology,Smartphone,4,79893.03,13996.5
+2025-08-17,Gurgaon,Technology,Headphones,1,2803.91,388.27
+2025-08-18,Pune,Furniture,Bookshelf,3,16966.79,-1106.74
+2025-08-19,Pune,Technology,Smartphone,2,43139.18,3845.04
+2025-08-20,Mumbai,Office Supplies,Notebook,2,297.26,60.29
+2025-08-23,Delhi,Office Supplies,Pen Set,5,1149.04,134.88
+2025-08-23,Delhi,Technology,Monitor,1,11132.11,1318.38
+2025-08-24,Chennai,Furniture,Office Chair,1,6529.54,-73.84
+2025-08-25,Mumbai,Furniture,Office Chair,1,6430.88,-307.79
+2025-08-26,Delhi,Furniture,Office Chair,5,34901.37,6068.87
+2025-08-26,Pune,Furniture,Desk,1,11540.76,269.27
+2025-08-27,Delhi,Office Supplies,Pen Set,1,236.71,28.13
+2025-08-27,Delhi,Technology,Smartphone,3,60918.12,9988.01
+2025-08-27,Hyderabad,Furniture,Desk,5,56874.19,-4190.69
+2025-08-28,Chennai,Office Supplies,Notebook,2,284.85,36.51
+2025-08-29,Pune,Furniture,Desk,1,10919.77,-519.67
+2025-08-30,Bengaluru,Technology,Laptop,5,267732.77,16650.71
+2025-08-30,Mumbai,Furniture,Desk,5,57254.61,7920.81
+2025-09-02,Hyderabad,Technology,Monitor,3,34818.02,7908.7
+2025-09-02,Nashik,Furniture,Desk,5,57578.22,77.76
+2025-09-03,Chennai,Technology,Headphones,3,8734.41,1642.49
+2025-09-03,Delhi,Furniture,Desk,5,58485.09,3733.67
+2025-09-03,Hyderabad,Furniture,Office Chair,1,6544.81,763.98
+2025-09-03,Nashik,Furniture,Office Chair,1,6376.22,1263.26
+2025-09-05,Bengaluru,Technology,Monitor,3,34549.21,7233.0
+2025-09-05,Nashik,Office Supplies,Notebook,2,277.93,89.61
+2025-09-05,Pune,Furniture,Desk,2,21851.63,3558.14
+2025-09-06,Delhi,Technology,Smartphone,3,62757.79,4661.18
+2025-09-06,Hyderabad,Office Supplies,Stapler,1,289.61,93.59
+2025-09-07,Bengaluru,Technology,Headphones,5,14167.38,2343.49
+2025-09-07,Gurgaon,Technology,Smartphone,3,64954.15,10043.11
+2025-09-07,Nashik,Furniture,Office Chair,5,34819.82,5707.46
+2025-09-08,Bengaluru,Furniture,Bookshelf,5,28074.26,3795.9
+2025-09-08,Nashik,Furniture,Bookshelf,1,5797.49,-110.19
+2025-09-09,Nashik,Office Supplies,Stapler,2,572.01,79.18
+2025-09-09,Pune,Office Supplies,Stapler,1,273.05,31.11
+2025-09-10,Pune,Furniture,Office Chair,4,26032.81,-2033.37
+2025-09-11,Mumbai,Office Supplies,Printer Paper,4,1759.65,611.99
+2025-09-12,Chennai,Furniture,Bookshelf,1,5611.17,-436.23
+2025-09-12,Hyderabad,Office Supplies,Printer Paper,4,1697.52,302.35
+2025-09-12,Nashik,Office Supplies,Pen Set,4,980.46,119.53
+2025-09-13,Nashik,Furniture,Bookshelf,3,16473.52,-718.57
+2025-09-14,Chennai,Furniture,Bookshelf,2,11492.59,374.26
+2025-09-14,Delhi,Office Supplies,Printer Paper,4,1686.29,578.34
+2025-09-15,Hyderabad,Furniture,Bookshelf,3,17982.52,1345.42
+2025-09-15,Hyderabad,Technology,Headphones,3,8352.5,1004.01
+2025-09-15,Mumbai,Office Supplies,Notebook,2,295.08,53.69
+2025-09-16,Nashik,Technology,Headphones,2,5647.59,1011.97
+2025-09-17,Chennai,Office Supplies,Pen Set,4,989.55,309.63
+2025-09-17,Delhi,Office Supplies,Notebook,5,747.01,93.23
+2025-09-17,Gurgaon,Furniture,Bookshelf,1,5505.46,451.38
+2025-09-17,Mumbai,Office Supplies,Notebook,3,423.29,75.42
+2025-09-19,Bengaluru,Office Supplies,Pen Set,4,955.35,177.64
+2025-09-20,Mumbai,Furniture,Desk,3,33338.01,-392.88
+2025-09-20,Mumbai,Office Supplies,Pen Set,4,973.58,305.46
+2025-09-21,Pune,Furniture,Bookshelf,2,10804.99,1866.21
+2025-09-22,Hyderabad,Technology,Smartphone,4,79213.89,5067.18
+2025-09-22,Mumbai,Office Supplies,Notebook,4,593.1,206.47
+2025-09-23,Delhi,Office Supplies,Notebook,4,555.27,55.95
+2025-09-23,Hyderabad,Furniture,Desk,3,32768.03,-2418.64
+2025-09-27,Delhi,Office Supplies,Printer Paper,3,1304.85,401.91
+2025-09-27,Delhi,Office Supplies,Stapler,5,1421.01,155.11
+2025-09-27,Hyderabad,Office Supplies,Stapler,2,543.47,66.06
+2025-09-28,Gurgaon,Furniture,Office Chair,5,33098.61,353.35
+2025-09-29,Gurgaon,Office Supplies,Printer Paper,2,852.26,213.77
+2025-09-30,Mumbai,Furniture,Bookshelf,3,16988.58,939.01
+2025-09-30,Nashik,Office Supplies,Pen Set,5,1199.53,384.85
+2025-10-01,Chennai,Furniture,Office Chair,5,33275.94,-1782.96
+2025-10-02,Bengaluru,Office Supplies,Pen Set,3,748.15,99.27
+2025-10-03,Gurgaon,Office Supplies,Stapler,5,1410.66,366.82
+2025-10-03,Mumbai,Office Supplies,Notebook,1,147.48,15.19
+2025-10-03,Pune,Office Supplies,Notebook,2,271.86,81.72
+2025-10-04,Bengaluru,Office Supplies,Notebook,3,427.82,114.11
+2025-10-04,Bengaluru,Office Supplies,Printer Paper,2,828.87,230.92
+2025-10-04,Delhi,Furniture,Office Chair,5,32441.77,5973.68
+2025-10-05,Bengaluru,Technology,Monitor,1,11423.67,1703.99
+2025-10-07,Bengaluru,Technology,Headphones,4,11254.12,691.55
+2025-10-08,Chennai,Furniture,Bookshelf,5,27264.06,-1099.76
+2025-10-08,Gurgaon,Technology,Smartphone,2,40552.09,5954.66
+2025-10-09,Pune,Technology,Monitor,1,10923.17,1446.97
+2025-10-11,Gurgaon,Furniture,Desk,5,59602.2,8262.15
+2025-10-11,Gurgaon,Furniture,Office Chair,3,19841.7,3822.3
+2025-10-12,Hyderabad,Technology,Laptop,3,163022.18,21650.65
+2025-10-13,Mumbai,Furniture,Desk,2,21779.25,-853.45
+2025-10-13,Nashik,Office Supplies,Stapler,4,1125.79,266.0
+2025-10-14,Bengaluru,Office Supplies,Notebook,5,703.73,105.51
+2025-10-14,Chennai,Technology,Headphones,2,5482.56,588.69
+2025-10-14,Nashik,Furniture,Office Chair,1,6539.27,1088.0
+2025-10-15,Bengaluru,Technology,Headphones,1,2943.06,214.89
+2025-10-17,Chennai,Furniture,Bookshelf,1,5564.07,858.54
+2025-10-18,Hyderabad,Technology,Headphones,2,5991.42,924.18
+2025-10-18,Pune,Office Supplies,Notebook,1,137.51,46.63
+2025-10-19,Chennai,Technology,Smartphone,3,61225.89,6969.34
+2025-10-20,Gurgaon,Technology,Laptop,5,252269.81,15803.29
+2025-10-21,Chennai,Office Supplies,Pen Set,5,1211.81,337.99
+2025-10-21,Chennai,Technology,Headphones,1,2990.88,589.69
+2025-10-21,Nashik,Technology,Laptop,5,265619.5,15606.59
+2025-10-22,Bengaluru,Furniture,Office Chair,3,19415.17,-688.17
+2025-10-23,Hyderabad,Technology,Laptop,5,273677.26,34559.47
+2025-10-24,Delhi,Technology,Laptop,4,212387.84,11128.33
+2025-10-24,Mumbai,Office Supplies,Pen Set,3,717.96,242.74
+2025-10-25,Gurgaon,Furniture,Office Chair,1,6950.37,1137.2
+2025-10-25,Mumbai,Technology,Smartphone,3,59745.83,11850.2
+2025-10-26,Bengaluru,Technology,Headphones,2,5645.01,972.61
+2025-10-26,Delhi,Furniture,Office Chair,3,19769.0,2644.12
+2025-10-26,Mumbai,Technology,Smartphone,1,21571.1,2809.27
+2025-10-27,Pune,Furniture,Bookshelf,4,21915.4,4104.83
+2025-10-28,Mumbai,Office Supplies,Notebook,4,550.57,186.63
+2025-10-28,Nashik,Technology,Laptop,1,51139.13,3566.9
+2025-10-29,Nashik,Office Supplies,Notebook,5,733.9,242.58
+2025-10-30,Gurgaon,Furniture,Bookshelf,5,29525.72,991.38
+2025-10-30,Mumbai,Furniture,Desk,2,23326.02,2327.47
+2025-10-31,Pune,Office Supplies,Stapler,2,574.58,98.4
+2025-11-01,Hyderabad,Furniture,Office Chair,1,6590.15,-299.41
+2025-11-02,Gurgaon,Office Supplies,Pen Set,2,469.65,119.35
+2025-11-03,Bengaluru,Office Supplies,Pen Set,5,1144.05,276.53
+2025-11-03,Chennai,Office Supplies,Stapler,3,866.41,278.86
+2025-11-04,Hyderabad,Technology,Headphones,3,8679.24,1754.06
+2025-11-05,Delhi,Furniture,Bookshelf,2,11048.11,-645.51
+2025-11-05,Nashik,Office Supplies,Notebook,3,445.92,131.33
+2025-11-06,Pune,Furniture,Bookshelf,4,22291.72,4091.82
+2025-11-07,Hyderabad,Office Supplies,Stapler,4,1104.5,218.31
+2025-11-07,Nashik,Technology,Laptop,4,217151.91,28308.29
+2025-11-09,Gurgaon,Furniture,Desk,3,33441.15,-2989.71
+2025-11-09,Pune,Office Supplies,Notebook,4,575.02,172.04
+2025-11-10,Bengaluru,Office Supplies,Printer Paper,2,840.67,121.36
+2025-11-10,Delhi,Furniture,Office Chair,1,6369.02,-212.72
+2025-11-10,Mumbai,Furniture,Bookshelf,2,11748.6,1254.67
+2025-11-10,Mumbai,Furniture,Office Chair,2,12678.23,1364.33
+2025-11-11,Chennai,Technology,Headphones,4,10881.02,582.46
+2025-11-13,Chennai,Technology,Smartphone,4,82884.2,12384.6
+2025-11-13,Hyderabad,Technology,Smartphone,3,61447.53,11134.96
+2025-11-14,Gurgaon,Technology,Headphones,3,8372.44,1784.28
+2025-11-14,Mumbai,Office Supplies,Printer Paper,1,439.91,112.13
+2025-11-16,Mumbai,Technology,Laptop,2,109759.05,14791.57
+2025-11-17,Chennai,Furniture,Desk,1,11106.41,835.79
+2025-11-17,Delhi,Technology,Monitor,3,32774.22,5111.56
+2025-11-17,Hyderabad,Technology,Monitor,2,22933.77,2941.77
+2025-11-17,Mumbai,Furniture,Desk,5,54383.23,6183.21
+2025-11-17,Nashik,Furniture,Desk,5,57145.91,9530.68
+2025-11-17,Pune,Office Supplies,Printer Paper,2,888.19,128.54
+2025-11-18,Pune,Office Supplies,Notebook,5,745.9,200.4
+2025-11-19,Bengaluru,Office Supplies,Stapler,5,1394.97,423.98
+2025-11-20,Hyderabad,Furniture,Desk,2,23942.07,2866.0
+2025-11-20,Nashik,Office Supplies,Printer Paper,5,2109.76,296.55
+2025-11-21,Hyderabad,Office Supplies,Notebook,1,142.05,43.68
+2025-11-21,Mumbai,Furniture,Bookshelf,5,28714.91,4441.34
+2025-11-21,Nashik,Office Supplies,Stapler,3,820.87,222.47
+2025-11-25,Hyderabad,Furniture,Bookshelf,5,29527.22,2105.13
+2025-11-25,Nashik,Furniture,Office Chair,1,6522.12,385.63
+2025-11-25,Nashik,Technology,Smartphone,3,61374.73,11255.17
+2025-11-26,Gurgaon,Technology,Monitor,4,46491.66,6075.24
+2025-11-27,Bengaluru,Office Supplies,Printer Paper,1,430.78,56.8
+2025-11-27,Chennai,Office Supplies,Pen Set,1,232.07,40.53
+2025-11-27,Gurgaon,Technology,Headphones,4,10989.79,556.62
+2025-11-27,Hyderabad,Furniture,Office Chair,4,25267.36,1474.87
+2025-11-28,Chennai,Office Supplies,Stapler,3,812.67,136.8
+2025-11-28,Delhi,Furniture,Bookshelf,3,17200.42,945.82
+2025-11-28,Delhi,Technology,Monitor,4,45922.61,5439.08
+2025-11-29,Chennai,Furniture,Office Chair,2,13782.04,-5.63
+2025-11-30,Bengaluru,Technology,Monitor,4,46078.86,5355.7
+2025-11-30,Mumbai,Furniture,Bookshelf,3,17185.84,209.1
+2025-12-01,Chennai,Furniture,Bookshelf,1,5660.6,-74.49
+2025-12-02,Hyderabad,Furniture,Desk,2,21995.72,3784.77
+2025-12-02,Nashik,Furniture,Bookshelf,4,21943.74,3482.87
+2025-12-03,Bengaluru,Office Supplies,Printer Paper,5,2168.62,474.78
+2025-12-04,Mumbai,Office Supplies,Notebook,1,149.86,47.96
+2025-12-05,Bengaluru,Furniture,Office Chair,5,32268.96,5573.53
+2025-12-05,Chennai,Furniture,Desk,5,54049.9,9546.65
+2025-12-05,Delhi,Technology,Monitor,1,11221.31,2086.23
+2025-12-05,Hyderabad,Technology,Headphones,5,14415.6,1144.2
+2025-12-07,Chennai,Furniture,Desk,4,47396.65,-3494.1
+2025-12-07,Mumbai,Technology,Monitor,1,11154.52,2611.38
+2025-12-08,Bengaluru,Office Supplies,Stapler,2,592.86,71.78
+2025-12-11,Nashik,Office Supplies,Pen Set,4,961.3,290.79
+2025-12-12,Pune,Office Supplies,Stapler,3,816.21,213.75
+2025-12-13,Delhi,Technology,Smartphone,5,103323.64,7797.77
+2025-12-13,Gurgaon,Furniture,Desk,5,55035.17,5617.81
+2025-12-13,Mumbai,Furniture,Office Chair,5,32324.74,-2092.95
+2025-12-14,Bengaluru,Furniture,Bookshelf,3,16450.23,535.97
+2025-12-15,Bengaluru,Office Supplies,Notebook,3,422.13,87.4
+2025-12-17,Delhi,Technology,Laptop,1,53648.28,12871.42
+2025-12-17,Gurgaon,Furniture,Office Chair,3,20472.82,2183.53
+2025-12-18,Hyderabad,Furniture,Office Chair,1,6333.7,199.3
+2025-12-20,Gurgaon,Office Supplies,Stapler,5,1399.67,149.62
+2025-12-20,Nashik,Office Supplies,Printer Paper,2,819.25,134.35
+2025-12-20,Nashik,Office Supplies,Printer Paper,5,2214.15,377.13
+2025-12-21,Delhi,Office Supplies,Stapler,3,837.6,132.03
+2025-12-22,Hyderabad,Office Supplies,Stapler,5,1435.6,383.0
+2025-12-23,Bengaluru,Furniture,Desk,1,10833.78,-936.74
+2025-12-26,Delhi,Furniture,Desk,1,11247.66,245.29
+2025-12-26,Gurgaon,Office Supplies,Pen Set,5,1185.52,402.29
+2025-12-26,Mumbai,Furniture,Desk,4,47346.42,-3965.2
+2025-12-27,Nashik,Technology,Laptop,4,208825.01,13980.57
+2025-12-29,Mumbai,Furniture,Desk,2,23310.96,2360.49
+2026-01-01,Bengaluru,Technology,Headphones,2,5839.76,1025.76
+2026-01-01,Bengaluru,Technology,Laptop,3,154459.2,27377.8
+2026-01-05,Chennai,Technology,Monitor,2,22068.31,2798.02
+2026-01-05,Hyderabad,Office Supplies,Pen Set,3,676.65,208.08
+2026-01-05,Hyderabad,Technology,Headphones,1,2770.57,527.64
+2026-01-08,Gurgaon,Furniture,Desk,3,34606.55,4445.87
+2026-01-08,Pune,Furniture,Office Chair,5,33356.75,6637.64
+2026-01-09,Gurgaon,Furniture,Office Chair,4,26234.96,310.87
+2026-01-09,Mumbai,Furniture,Office Chair,4,26862.66,-1110.38
+2026-01-10,Mumbai,Technology,Monitor,1,11389.24,619.48
+2026-01-11,Gurgaon,Office Supplies,Printer Paper,4,1758.66,465.75
+2026-01-11,Mumbai,Technology,Monitor,1,11091.98,1860.95
+2026-01-11,Nashik,Office Supplies,Notebook,2,281.3,97.24
+2026-01-14,Delhi,Office Supplies,Printer Paper,4,1795.88,475.08
+2026-01-14,Pune,Office Supplies,Stapler,1,272.92,72.25
+2026-01-16,Bengaluru,Technology,Headphones,2,5809.24,1065.34
+2026-01-16,Gurgaon,Furniture,Office Chair,2,12810.66,1352.7
+2026-01-18,Gurgaon,Office Supplies,Pen Set,1,246.03,71.38
+2026-01-18,Pune,Office Supplies,Printer Paper,4,1791.8,524.27
+2026-01-18,Pune,Technology,Smartphone,5,104600.35,15691.68
+2026-01-19,Chennai,Furniture,Office Chair,4,25519.07,2582.8
+2026-01-19,Chennai,Furniture,Office Chair,5,34066.29,-432.65
+2026-01-19,Chennai,Office Supplies,Pen Set,2,462.85,141.71
+2026-01-19,Hyderabad,Furniture,Bookshelf,1,5946.51,-473.86
+2026-01-22,Nashik,Office Supplies,Pen Set,1,243.18,29.12
+2026-01-23,Mumbai,Technology,Headphones,1,2968.28,548.61
+2026-01-24,Pune,Furniture,Bookshelf,4,22835.79,2239.47
+2026-01-24,Pune,Furniture,Bookshelf,4,23124.98,-1453.13
+2026-01-25,Chennai,Technology,Laptop,5,268579.82,30941.1
+2026-01-25,Pune,Technology,Smartphone,1,20322.25,4345.64
+2026-01-26,Hyderabad,Technology,Laptop,2,104696.74,21807.5
+2026-01-26,Pune,Technology,Monitor,1,10945.04,1798.85
+2026-01-28,Mumbai,Furniture,Office Chair,3,20782.98,1052.15
+2026-01-30,Bengaluru,Technology,Smartphone,2,41799.64,7824.43
+2026-01-30,Nashik,Furniture,Bookshelf,1,5598.15,856.87
+2026-01-31,Bengaluru,Technology,Headphones,1,2702.89,507.22
+2026-01-31,Delhi,Furniture,Bookshelf,4,23582.77,-69.92
+2026-02-01,Mumbai,Technology,Headphones,3,8379.85,1831.58
+2026-02-03,Hyderabad,Office Supplies,Printer Paper,5,2112.4,526.21
+2026-02-03,Hyderabad,Technology,Monitor,4,43275.51,6770.13
+2026-02-04,Chennai,Office Supplies,Notebook,3,411.92,49.54
+2026-02-04,Gurgaon,Office Supplies,Notebook,4,550.03,59.65
+2026-02-05,Nashik,Furniture,Desk,4,45003.1,4717.18
+2026-02-06,Bengaluru,Technology,Smartphone,3,65626.14,3408.37
+2026-02-07,Delhi,Office Supplies,Stapler,1,280.0,78.04
+2026-02-11,Chennai,Furniture,Bookshelf,5,27398.43,-1601.26
+2026-02-11,Gurgaon,Technology,Monitor,3,34403.76,2615.14
+2026-02-11,Hyderabad,Technology,Monitor,5,56875.41,7402.96
+2026-02-12,Bengaluru,Office Supplies,Printer Paper,1,419.75,103.09
+2026-02-12,Mumbai,Office Supplies,Notebook,4,562.3,154.83
+2026-02-12,Pune,Technology,Headphones,2,5971.43,1459.11
+2026-02-13,Gurgaon,Technology,Headphones,1,2826.67,276.77
+2026-02-15,Hyderabad,Furniture,Office Chair,4,26115.17,3352.38
+2026-02-16,Hyderabad,Office Supplies,Stapler,4,1111.52,258.55
+2026-02-16,Nashik,Office Supplies,Notebook,3,421.27,132.89
+2026-02-17,Hyderabad,Office Supplies,Notebook,3,407.78,95.38
+2026-02-17,Pune,Office Supplies,Printer Paper,4,1677.0,212.37
+2026-02-17,Pune,Technology,Headphones,4,11642.24,1060.6
+2026-02-18,Mumbai,Technology,Laptop,3,159169.68,14157.53
+2026-02-18,Pune,Office Supplies,Pen Set,4,961.15,274.52
+2026-02-19,Mumbai,Office Supplies,Pen Set,4,950.56,197.29
+2026-02-19,Pune,Furniture,Bookshelf,4,23653.86,449.48
+2026-02-20,Delhi,Technology,Laptop,2,103232.78,25291.46
+2026-02-20,Gurgaon,Furniture,Bookshelf,4,21701.36,3209.08
+2026-02-21,Gurgaon,Office Supplies,Printer Paper,4,1663.26,229.84
+2026-02-21,Nashik,Office Supplies,Stapler,2,589.01,176.89
+2026-02-22,Bengaluru,Office Supplies,Pen Set,4,954.45,211.1
+2026-02-22,Delhi,Office Supplies,Printer Paper,5,2157.18,748.75
+2026-02-22,Mumbai,Office Supplies,Pen Set,2,465.14,118.99
+2026-02-24,Nashik,Furniture,Desk,4,45324.27,-4043.18
+2026-02-25,Bengaluru,Furniture,Bookshelf,4,22316.07,-1393.17
+2026-02-25,Mumbai,Furniture,Desk,2,21954.17,2333.44
+2026-02-26,Pune,Furniture,Bookshelf,5,27859.41,5267.07
+2026-02-27,Bengaluru,Office Supplies,Printer Paper,2,878.67,298.11
+2026-03-04,Bengaluru,Furniture,Desk,5,54314.19,4848.41
+2026-03-04,Chennai,Technology,Monitor,3,34347.58,8298.92
+2026-03-04,Gurgaon,Furniture,Office Chair,4,27215.5,2438.68
+2026-03-06,Gurgaon,Furniture,Office Chair,1,6523.21,-223.71
+2026-03-06,Hyderabad,Furniture,Desk,2,21889.44,1034.35
+2026-03-07,Chennai,Technology,Headphones,4,11440.73,2480.92
+2026-03-07,Mumbai,Office Supplies,Pen Set,3,686.9,193.75
+2026-03-08,Bengaluru,Office Supplies,Notebook,5,703.53,71.39
+2026-03-08,Mumbai,Office Supplies,Notebook,5,675.44,189.17
+2026-03-09,Delhi,Office Supplies,Printer Paper,4,1659.24,210.23
+2026-03-09,Gurgaon,Office Supplies,Stapler,2,552.34,176.39
+2026-03-09,Mumbai,Office Supplies,Printer Paper,5,2248.18,384.4
+2026-03-10,Chennai,Furniture,Office Chair,3,20799.7,1505.73
+2026-03-10,Hyderabad,Office Supplies,Pen Set,4,905.24,91.58
+2026-03-10,Pune,Furniture,Office Chair,4,27946.91,-668.07
+2026-03-13,Bengaluru,Furniture,Bookshelf,2,11989.28,771.9
+2026-03-15,Chennai,Office Supplies,Notebook,1,143.08,46.24
+2026-03-16,Delhi,Furniture,Desk,4,43319.58,1564.02
+2026-03-16,Gurgaon,Technology,Smartphone,5,99635.91,17567.95
+2026-03-16,Pune,Office Supplies,Stapler,2,552.91,104.07
+2026-03-19,Delhi,Furniture,Bookshelf,3,17821.8,-925.06
+2026-03-19,Delhi,Furniture,Office Chair,4,27113.0,-1305.7
+2026-03-19,Nashik,Furniture,Bookshelf,5,29932.71,3664.65
+2026-03-20,Chennai,Furniture,Desk,3,35092.42,1975.03
+2026-03-21,Delhi,Technology,Smartphone,4,84411.39,10785.0
+2026-03-21,Gurgaon,Furniture,Bookshelf,2,10859.15,462.22
+2026-03-21,Mumbai,Furniture,Bookshelf,3,16598.83,2219.85
+2026-03-21,Mumbai,Technology,Headphones,4,11179.41,2240.05
+2026-03-21,Nashik,Technology,Laptop,1,52695.92,9914.75
+2026-03-23,Delhi,Office Supplies,Printer Paper,1,431.64,132.79
+2026-03-24,Mumbai,Furniture,Office Chair,3,20741.16,-2016.45
+2026-03-24,Mumbai,Office Supplies,Pen Set,1,244.77,25.33
+2026-03-25,Gurgaon,Furniture,Desk,4,47063.02,-2755.35
+2026-03-26,Mumbai,Furniture,Office Chair,1,6964.31,1025.55
+2026-03-26,Mumbai,Technology,Smartphone,1,20274.03,2044.8
+2026-03-28,Pune,Furniture,Office Chair,2,13313.34,-968.24
+2026-03-29,Nashik,Office Supplies,Printer Paper,1,437.56,130.49
+2026-03-30,Chennai,Office Supplies,Stapler,4,1120.68,164.41
+2026-03-30,Gurgaon,Furniture,Desk,5,59700.83,11716.7
+2026-04-02,Mumbai,Furniture,Bookshelf,1,5694.16,984.58
+2026-04-04,Hyderabad,Office Supplies,Pen Set,5,1140.91,234.01
+2026-04-05,Nashik,Furniture,Bookshelf,2,11324.88,-794.18
+2026-04-05,Pune,Office Supplies,Pen Set,3,709.1,157.43
+2026-04-06,Bengaluru,Technology,Headphones,2,5930.04,1083.22
+2026-04-06,Hyderabad,Technology,Smartphone,5,105539.71,18350.85
+2026-04-07,Gurgaon,Office Supplies,Pen Set,2,486.06,128.25
+2026-04-10,Mumbai,Office Supplies,Printer Paper,5,2028.46,559.66
+2026-04-12,Nashik,Office Supplies,Printer Paper,2,887.81,305.45
+2026-04-14,Mumbai,Office Supplies,Printer Paper,1,417.11,142.18
+2026-04-17,Gurgaon,Furniture,Office Chair,2,13196.5,997.8
+2026-04-17,Nashik,Office Supplies,Stapler,4,1165.22,245.82
+2026-04-19,Nashik,Furniture,Bookshelf,5,28056.76,-2553.67
+2026-04-20,Bengaluru,Office Supplies,Stapler,1,291.17,66.87
+2026-04-20,Nashik,Furniture,Desk,4,47392.83,-2841.06
+2026-04-21,Delhi,Technology,Monitor,1,10986.76,1992.19
+2026-04-23,Gurgaon,Office Supplies,Stapler,2,575.49,177.97
+2026-04-23,Mumbai,Furniture,Office Chair,2,12946.66,1222.49
+2026-04-24,Chennai,Technology,Smartphone,1,21355.77,1106.83
+2026-04-24,Delhi,Furniture,Bookshelf,5,27029.17,4045.0
+2026-04-24,Delhi,Technology,Smartphone,3,64563.75,8544.54
+2026-04-25,Pune,Furniture,Desk,4,47719.57,8105.19
+2026-04-26,Gurgaon,Office Supplies,Stapler,2,562.21,134.22
+2026-04-26,Mumbai,Technology,Smartphone,5,100749.22,14757.24
+2026-04-27,Gurgaon,Technology,Smartphone,1,20075.09,1945.79
+2026-04-28,Bengaluru,Technology,Laptop,2,101285.62,14678.58
+2026-04-28,Nashik,Technology,Monitor,5,58531.46,4529.48
+2026-04-29,Hyderabad,Furniture,Desk,5,56795.55,-4618.63
+2026-04-30,Delhi,Furniture,Desk,2,22696.29,-1284.78
+2026-04-30,Hyderabad,Office Supplies,Notebook,5,701.85,150.67
+2026-04-30,Nashik,Technology,Smartphone,5,107065.68,15156.82
+2026-05-01,Bengaluru,Office Supplies,Notebook,3,424.2,112.95
+2026-05-01,Chennai,Furniture,Bookshelf,5,29790.93,2591.05
+2026-05-01,Gurgaon,Furniture,Bookshelf,5,28787.52,1908.36
+2026-05-01,Hyderabad,Furniture,Desk,2,23533.61,4497.47
+2026-05-01,Pune,Furniture,Bookshelf,1,5894.19,-119.39
+2026-05-04,Chennai,Furniture,Office Chair,1,6873.19,1216.71
+2026-05-07,Delhi,Technology,Laptop,3,150381.21,10715.07
+2026-05-08,Bengaluru,Furniture,Bookshelf,5,29620.64,3449.78
+2026-05-08,Gurgaon,Technology,Headphones,2,5649.75,1096.38
+2026-05-08,Mumbai,Technology,Headphones,2,5867.39,676.08
+2026-05-09,Delhi,Furniture,Office Chair,2,13596.31,-980.19
+2026-05-09,Delhi,Technology,Headphones,4,11254.73,2732.69
+2026-05-09,Nashik,Furniture,Desk,4,44586.15,-2041.65
+2026-05-10,Chennai,Furniture,Office Chair,4,27890.21,2528.96
+2026-05-11,Chennai,Technology,Smartphone,4,84053.97,6127.55
+2026-05-12,Pune,Furniture,Bookshelf,5,28333.87,-766.55
+2026-05-13,Pune,Office Supplies,Stapler,3,883.21,132.07
+2026-05-14,Mumbai,Furniture,Office Chair,2,13496.78,-534.76
+2026-05-14,Mumbai,Office Supplies,Printer Paper,4,1632.75,319.64
+2026-05-14,Pune,Technology,Laptop,1,50702.51,7659.68
+2026-05-15,Gurgaon,Office Supplies,Stapler,3,878.19,173.68
+2026-05-15,Pune,Furniture,Bookshelf,2,11320.93,314.78
+2026-05-16,Hyderabad,Furniture,Desk,2,21800.62,-1727.09
+2026-05-16,Nashik,Technology,Monitor,5,58160.6,10413.77
+2026-05-17,Delhi,Furniture,Desk,2,22847.4,1838.88
+2026-05-17,Delhi,Office Supplies,Pen Set,5,1159.45,313.23
+2026-05-20,Hyderabad,Office Supplies,Notebook,1,135.28,29.91
+2026-05-20,Hyderabad,Technology,Monitor,2,22670.79,2807.98
+2026-05-20,Mumbai,Furniture,Bookshelf,2,11922.6,145.84
+2026-05-20,Mumbai,Technology,Headphones,5,14726.34,1762.41
+2026-05-20,Mumbai,Technology,Smartphone,5,104110.05,16811.81
+2026-05-20,Pune,Office Supplies,Pen Set,2,499.71,132.57
+2026-05-21,Gurgaon,Office Supplies,Printer Paper,5,2070.85,533.02
+2026-05-21,Mumbai,Technology,Headphones,4,11719.03,2719.02
+2026-05-22,Bengaluru,Technology,Monitor,3,34009.67,6644.23
+2026-05-23,Gurgaon,Technology,Smartphone,1,21701.57,2735.93
+2026-05-23,Hyderabad,Furniture,Office Chair,4,26963.33,-1188.65
+2026-05-24,Bengaluru,Office Supplies,Pen Set,3,714.4,249.15
+2026-05-24,Gurgaon,Technology,Headphones,1,2895.46,319.57
+2026-05-24,Hyderabad,Office Supplies,Stapler,1,299.17,100.34
+2026-05-25,Nashik,Office Supplies,Notebook,1,136.13,43.67
+2026-05-26,Delhi,Furniture,Bookshelf,1,5840.57,-69.16
+2026-05-27,Hyderabad,Technology,Laptop,3,152561.89,14387.37
+2026-05-28,Gurgaon,Office Supplies,Notebook,5,744.68,228.89
+2026-05-28,Pune,Office Supplies,Stapler,2,566.32,177.39
+2026-06-01,Hyderabad,Technology,Headphones,3,8787.47,1082.51
+2026-06-02,Hyderabad,Office Supplies,Stapler,3,888.73,243.88
+2026-06-05,Chennai,Office Supplies,Pen Set,2,470.72,76.64
+2026-06-05,Hyderabad,Office Supplies,Printer Paper,4,1682.23,452.64
+2026-06-07,Chennai,Technology,Monitor,2,21681.58,2128.5
+2026-06-09,Bengaluru,Furniture,Bookshelf,1,5445.02,496.88
+2026-06-09,Pune,Furniture,Desk,5,58830.92,7502.26
+2026-06-10,Gurgaon,Furniture,Desk,1,11560.71,1777.92
+2026-06-10,Pune,Technology,Laptop,3,152159.21,10043.72
+2026-06-11,Mumbai,Furniture,Desk,4,46243.71,5115.84
+2026-06-12,Bengaluru,Technology,Smartphone,3,62246.56,14925.16
+2026-06-12,Pune,Office Supplies,Notebook,4,593.97,87.62
+2026-06-13,Delhi,Furniture,Bookshelf,5,28167.41,-2732.82
+2026-06-13,Mumbai,Technology,Smartphone,3,60163.55,4063.21
+2026-06-15,Chennai,Technology,Monitor,3,34834.91,3396.61
+2026-06-15,Gurgaon,Furniture,Bookshelf,5,28829.42,264.35
+2026-06-15,Pune,Technology,Laptop,4,214159.75,36566.22
+2026-06-16,Hyderabad,Furniture,Bookshelf,1,5891.38,817.12
+2026-06-16,Nashik,Technology,Monitor,3,34600.89,7699.22
+2026-06-17,Mumbai,Office Supplies,Pen Set,4,978.93,164.96
+2026-06-18,Chennai,Technology,Monitor,3,34919.04,8329.42
+2026-06-18,Gurgaon,Furniture,Office Chair,2,13768.74,579.65
+2026-06-20,Chennai,Technology,Smartphone,2,39840.1,3451.28
+2026-06-20,Delhi,Furniture,Desk,5,54816.75,-208.33
+2026-06-20,Nashik,Technology,Monitor,1,11666.93,1539.98
+2026-06-21,Hyderabad,Furniture,Bookshelf,5,29856.13,361.41
+2026-06-24,Chennai,Technology,Smartphone,3,63024.85,14844.53
+2026-06-24,Delhi,Office Supplies,Notebook,1,148.05,17.4
+2026-06-24,Hyderabad,Furniture,Desk,2,23411.86,-1541.78
+2026-06-24,Hyderabad,Technology,Headphones,3,8283.53,1457.57
+2026-06-24,Nashik,Furniture,Bookshelf,1,5838.98,992.93
+2026-07-01,Gurgaon,Technology,Headphones,4,11358.07,1081.84
+2026-07-01,Nashik,Furniture,Desk,4,46907.24,3592.02
+2026-07-01,Nashik,Office Supplies,Notebook,2,282.96,83.92
+2026-07-02,Chennai,Office Supplies,Printer Paper,5,2165.48,551.22
+2026-07-02,Pune,Technology,Monitor,2,23166.88,1162.36
+2026-07-03,Hyderabad,Office Supplies,Notebook,1,149.62,49.25
+2026-07-05,Hyderabad,Technology,Headphones,3,8424.28,1863.37
+2026-07-07,Bengaluru,Technology,Smartphone,2,39930.54,8700.14
+2026-07-07,Chennai,Office Supplies,Stapler,1,274.84,77.38
+2026-07-08,Chennai,Office Supplies,Pen Set,3,686.32,80.35
+2026-07-08,Mumbai,Office Supplies,Stapler,1,270.79,51.04
+2026-07-10,Delhi,Furniture,Office Chair,3,20508.21,1156.46
+2026-07-10,Gurgaon,Office Supplies,Pen Set,3,702.07,168.56
+2026-07-10,Hyderabad,Office Supplies,Stapler,2,591.98,107.33
+2026-07-10,Nashik,Furniture,Bookshelf,5,28033.54,4580.35
+2026-07-10,Pune,Office Supplies,Printer Paper,3,1296.68,292.2
+2026-07-11,Chennai,Furniture,Bookshelf,5,29868.57,-1780.44
+2026-07-11,Delhi,Office Supplies,Printer Paper,2,828.08,238.06
+2026-07-11,Delhi,Technology,Headphones,1,2851.36,240.97
+2026-07-12,Pune,Technology,Smartphone,3,59466.93,5098.42
+2026-07-14,Mumbai,Technology,Laptop,3,162222.99,10600.66
+2026-07-14,Nashik,Technology,Laptop,4,219144.52,38163.14
+2026-07-15,Gurgaon,Technology,Smartphone,5,103277.75,15717.27
+2026-07-15,Hyderabad,Furniture,Office Chair,1,6690.94,-644.16
+2026-07-16,Gurgaon,Furniture,Bookshelf,5,27387.96,4354.24
+2026-07-17,Bengaluru,Furniture,Desk,4,47423.7,4067.49
+2026-07-17,Chennai,Furniture,Office Chair,1,6632.73,36.03
+2026-07-17,Chennai,Office Supplies,Notebook,1,144.62,21.11
+2026-07-17,Gurgaon,Furniture,Desk,3,33326.41,4473.05
+2026-07-18,Bengaluru,Technology,Monitor,2,23719.04,4125.85
+2026-07-18,Gurgaon,Office Supplies,Pen Set,2,461.99,149.91
+2026-07-18,Gurgaon,Office Supplies,Stapler,1,276.73,41.73
+2026-07-18,Hyderabad,Technology,Monitor,1,11824.63,1355.1
+2026-07-18,Pune,Office Supplies,Pen Set,5,1207.25,220.15
+2026-07-19,Pune,Technology,Smartphone,4,86490.25,5742.04
+2026-07-20,Bengaluru,Furniture,Bookshelf,3,17252.21,2531.33
+2026-07-20,Chennai,Furniture,Office Chair,4,25717.85,4152.55
+2026-07-20,Hyderabad,Technology,Headphones,3,8390.95,2047.7
+2026-07-20,Mumbai,Furniture,Bookshelf,1,5556.66,123.03
+2026-07-20,Nashik,Technology,Headphones,3,8722.55,2018.68
+2026-07-21,Hyderabad,Furniture,Office Chair,2,13400.52,-401.09
+2026-07-23,Chennai,Technology,Monitor,5,59927.35,10133.14
+2026-07-23,Gurgaon,Technology,Monitor,2,23989.67,5562.76
+2026-07-24,Bengaluru,Office Supplies,Stapler,5,1445.97,337.56
+2026-07-24,Hyderabad,Furniture,Office Chair,4,27589.34,-1876.19
+2026-07-24,Hyderabad,Office Supplies,Pen Set,4,922.59,186.2
+2026-07-25,Delhi,Technology,Monitor,3,34881.16,1826.52
+2026-07-28,Gurgaon,Office Supplies,Stapler,5,1479.3,326.17
+2026-07-28,Mumbai,Office Supplies,Pen Set,1,236.06,69.06
+2026-07-28,Mumbai,Technology,Laptop,3,159224.09,19711.3
+2026-07-31,Chennai,Furniture,Bookshelf,1,5842.37,-79.61
+2026-08-01,Nashik,Technology,Headphones,2,5483.98,873.65
+2026-08-01,Pune,Office Supplies,Stapler,5,1427.21,293.0
+2026-08-02,Nashik,Technology,Monitor,3,34607.28,2107.91
+2026-08-03,Gurgaon,Technology,Smartphone,4,87407.35,9472.54
+2026-08-03,Pune,Furniture,Office Chair,4,25303.62,1519.23
+2026-08-05,Bengaluru,Furniture,Bookshelf,1,5901.06,-60.17
+2026-08-05,Gurgaon,Technology,Headphones,2,5429.87,942.63
+2026-08-06,Bengaluru,Office Supplies,Stapler,1,280.67,71.26
+2026-08-07,Nashik,Office Supplies,Stapler,1,291.68,37.42
+2026-08-07,Pune,Office Supplies,Stapler,3,866.91,183.16
+2026-08-10,Bengaluru,Office Supplies,Pen Set,4,945.12,196.7
+2026-08-10,Mumbai,Furniture,Bookshelf,5,27805.19,4324.09
+2026-08-10,Mumbai,Office Supplies,Pen Set,3,687.58,173.14
+2026-08-11,Chennai,Office Supplies,Printer Paper,1,441.58,145.69
+2026-08-12,Hyderabad,Technology,Monitor,3,35691.59,4430.79
+2026-08-14,Delhi,Office Supplies,Stapler,4,1141.52,228.29
+2026-08-17,Bengaluru,Technology,Headphones,4,11951.76,2588.94
+2026-08-18,Mumbai,Technology,Headphones,1,2719.87,499.14
+2026-08-19,Gurgaon,Furniture,Office Chair,1,6986.41,-19.41
+2026-08-19,Mumbai,Office Supplies,Notebook,3,422.0,83.38
+2026-08-20,Hyderabad,Technology,Smartphone,3,63150.16,15633.59
+2026-08-20,Mumbai,Office Supplies,Pen Set,4,962.1,288.61
+2026-08-21,Chennai,Office Supplies,Stapler,3,826.33,203.55
+2026-08-21,Gurgaon,Furniture,Desk,3,33712.18,5652.12
+2026-08-21,Hyderabad,Technology,Laptop,4,217567.37,32655.88
+2026-08-24,Delhi,Office Supplies,Printer Paper,4,1660.96,466.45
+2026-08-24,Pune,Furniture,Desk,2,22029.51,4143.81
+2026-08-25,Chennai,Technology,Smartphone,3,63958.6,4300.47
+2026-08-26,Hyderabad,Technology,Monitor,4,44113.97,3060.9
+2026-08-27,Chennai,Technology,Smartphone,3,65059.77,5131.29
+2026-08-27,Gurgaon,Technology,Headphones,4,11365.13,2602.34
+2026-08-28,Delhi,Furniture,Desk,4,46741.0,-4372.87
+2026-08-28,Nashik,Technology,Laptop,1,54512.49,6659.88
+2026-08-28,Pune,Furniture,Bookshelf,4,23131.45,3173.34
+2026-08-29,Bengaluru,Technology,Smartphone,4,80567.4,11450.53
+2026-08-29,Chennai,Furniture,Bookshelf,5,28732.9,3345.09
+2026-08-29,Delhi,Technology,Monitor,4,44835.17,3011.81
+2026-08-30,Hyderabad,Technology,Smartphone,5,103230.55,24248.49
+2026-09-01,Gurgaon,Office Supplies,Notebook,3,428.06,104.37
+2026-09-02,Chennai,Technology,Laptop,2,103544.79,23717.31
+2026-09-02,Nashik,Furniture,Bookshelf,3,17187.38,-1022.06
+2026-09-03,Delhi,Office Supplies,Printer Paper,1,411.61,55.7
+2026-09-03,Nashik,Office Supplies,Printer Paper,3,1216.28,277.79
+2026-09-04,Chennai,Furniture,Bookshelf,4,23685.07,4494.03
+2026-09-04,Mumbai,Office Supplies,Printer Paper,3,1258.36,329.03
+2026-09-05,Pune,Furniture,Bookshelf,1,5405.7,-109.06
+2026-09-06,Bengaluru,Office Supplies,Stapler,3,896.1,192.59
+2026-09-06,Chennai,Furniture,Desk,1,11448.15,-1133.46
+2026-09-06,Chennai,Technology,Monitor,5,56241.75,10707.76
+2026-09-06,Hyderabad,Office Supplies,Printer Paper,2,838.84,272.19
+2026-09-06,Nashik,Office Supplies,Notebook,4,597.31,189.0
+2026-09-07,Chennai,Office Supplies,Printer Paper,2,815.68,239.85
+2026-09-08,Chennai,Furniture,Office Chair,4,27912.43,-350.74
+2026-09-08,Gurgaon,Technology,Smartphone,5,101982.46,16562.32
+2026-09-08,Nashik,Office Supplies,Pen Set,1,235.53,55.95
+2026-09-09,Pune,Office Supplies,Pen Set,2,485.17,152.58
+2026-09-11,Delhi,Office Supplies,Printer Paper,4,1691.16,410.67
+2026-09-13,Gurgaon,Office Supplies,Printer Paper,1,424.88,81.34
+2026-09-14,Gurgaon,Furniture,Bookshelf,3,17086.21,3342.21
+2026-09-14,Gurgaon,Technology,Monitor,4,47299.4,9543.68
+2026-09-16,Bengaluru,Furniture,Office Chair,4,26433.93,-2141.13
+2026-09-17,Bengaluru,Technology,Laptop,3,150037.98,16762.39
+2026-09-17,Gurgaon,Furniture,Office Chair,2,13666.06,-416.47
+2026-09-19,Gurgaon,Technology,Laptop,5,269481.13,51728.67
+2026-09-19,Nashik,Technology,Monitor,2,22118.8,3801.93
+2026-09-20,Delhi,Office Supplies,Stapler,5,1394.21,382.38
+2026-09-20,Nashik,Technology,Laptop,3,164737.18,40108.42
+2026-09-21,Nashik,Office Supplies,Stapler,4,1157.63,126.47
+2026-09-22,Bengaluru,Furniture,Desk,5,56576.72,635.67
+2026-09-22,Gurgaon,Technology,Smartphone,2,43048.69,5783.65
+2026-09-23,Bengaluru,Office Supplies,Notebook,2,290.62,56.33
+2026-09-23,Gurgaon,Furniture,Desk,3,35169.75,4608.24
+2026-09-24,Bengaluru,Office Supplies,Pen Set,2,485.36,116.73
+2026-09-24,Nashik,Furniture,Bookshelf,1,5701.1,-332.43
+2026-09-25,Chennai,Technology,Monitor,5,58112.25,9556.1
+2026-09-26,Chennai,Technology,Headphones,5,14682.84,2956.24
+2026-09-26,Hyderabad,Office Supplies,Notebook,5,723.17,79.07
+2026-09-26,Hyderabad,Technology,Headphones,4,11382.77,1454.39
+2026-09-26,Nashik,Technology,Headphones,3,8460.85,1873.23
+2026-09-27,Bengaluru,Technology,Smartphone,3,62678.43,13306.09
+2026-09-29,Chennai,Office Supplies,Stapler,2,548.66,72.3
+2026-09-29,Mumbai,Furniture,Desk,4,44488.7,3563.64
+2026-09-30,Mumbai,Office Supplies,Pen Set,1,234.16,58.89
+2026-09-30,Pune,Office Supplies,Pen Set,4,988.76,204.56
+2026-10-01,Hyderabad,Technology,Headphones,5,14911.71,2033.5
+2026-10-02,Delhi,Furniture,Office Chair,1,6505.96,138.71
+2026-10-02,Pune,Technology,Headphones,4,11066.51,1829.66
+2026-10-03,Chennai,Furniture,Desk,4,47858.36,571.59
+2026-10-03,Hyderabad,Furniture,Bookshelf,4,23823.59,-4.37
+2026-10-06,Chennai,Technology,Monitor,5,59594.65,4605.81
+2026-10-07,Chennai,Technology,Smartphone,5,106254.18,14955.03
+2026-10-08,Bengaluru,Furniture,Office Chair,2,13379.56,2672.95
+2026-10-08,Gurgaon,Office Supplies,Stapler,2,541.61,54.49
+2026-10-08,Nashik,Furniture,Office Chair,3,19784.6,-1241.92
+2026-10-12,Chennai,Technology,Monitor,2,23557.44,2007.61
+2026-10-12,Delhi,Technology,Laptop,2,106625.43,15280.21
+2026-10-12,Gurgaon,Technology,Laptop,4,205053.94,23822.96
+2026-10-12,Nashik,Furniture,Desk,2,23185.6,2731.26
+2026-10-13,Bengaluru,Technology,Smartphone,5,100345.05,21206.67
+2026-10-13,Nashik,Furniture,Bookshelf,3,16299.79,2572.24
+2026-10-15,Delhi,Technology,Smartphone,1,19918.86,2446.81
+2026-10-15,Gurgaon,Furniture,Desk,4,43318.65,1408.14
+2026-10-17,Mumbai,Office Supplies,Stapler,4,1185.49,265.96
+2026-10-18,Delhi,Office Supplies,Printer Paper,2,876.19,278.79
+2026-10-18,Hyderabad,Furniture,Office Chair,4,27162.0,317.6
+2026-10-19,Chennai,Office Supplies,Pen Set,3,732.25,162.67
+2026-10-19,Hyderabad,Office Supplies,Stapler,4,1129.25,212.36
+2026-10-19,Hyderabad,Technology,Headphones,2,5551.61,448.73
+2026-10-22,Delhi,Technology,Laptop,3,162387.54,24607.0
+2026-10-22,Mumbai,Office Supplies,Pen Set,1,227.44,35.94
+2026-10-22,Mumbai,Office Supplies,Stapler,5,1396.2,283.29
+2026-10-22,Pune,Office Supplies,Printer Paper,5,2153.3,268.68
+2026-10-23,Delhi,Office Supplies,Notebook,4,561.83,57.67
+2026-10-25,Chennai,Office Supplies,Stapler,3,826.56,162.72
+2026-10-25,Delhi,Furniture,Desk,4,45698.85,5280.05
+2026-10-25,Nashik,Office Supplies,Printer Paper,1,447.72,95.03
+2026-10-25,Pune,Furniture,Office Chair,4,27984.67,349.08
+2026-10-25,Pune,Technology,Laptop,5,269391.91,39167.05
+2026-10-26,Bengaluru,Office Supplies,Printer Paper,5,2236.86,309.91
+2026-10-27,Chennai,Technology,Laptop,4,216318.96,40231.15
+2026-10-28,Hyderabad,Technology,Laptop,4,201950.15,17456.9
+2026-10-29,Bengaluru,Technology,Monitor,3,35414.42,2897.28
+2026-10-29,Chennai,Furniture,Desk,2,23541.15,-18.71
+2026-10-29,Gurgaon,Furniture,Desk,5,59495.46,7657.8
+2026-10-29,Mumbai,Technology,Monitor,5,56365.92,11946.38
+2026-10-30,Chennai,Furniture,Bookshelf,4,23753.3,2923.95
+2026-10-31,Bengaluru,Technology,Laptop,3,154645.2,31078.9
+2026-10-31,Mumbai,Technology,Laptop,3,152785.98,23147.06
+2026-11-01,Gurgaon,Furniture,Desk,1,10910.76,295.38
+2026-11-01,Nashik,Technology,Monitor,1,11510.27,718.89
+2026-11-02,Bengaluru,Furniture,Office Chair,3,20749.81,3398.43
+2026-11-02,Delhi,Furniture,Desk,1,11544.74,1075.51
+2026-11-03,Hyderabad,Furniture,Bookshelf,5,29301.33,793.26
+2026-11-03,Hyderabad,Office Supplies,Pen Set,1,227.85,41.77
+2026-11-04,Nashik,Furniture,Office Chair,5,32133.98,-2272.49
+2026-11-04,Pune,Furniture,Desk,5,57325.9,7884.91
+2026-11-06,Delhi,Technology,Smartphone,1,21109.08,3906.08
+2026-11-06,Hyderabad,Office Supplies,Printer Paper,1,417.43,124.19
+2026-11-07,Bengaluru,Technology,Smartphone,2,40055.64,7270.27
+2026-11-07,Nashik,Furniture,Bookshelf,5,28122.8,1565.53
+2026-11-07,Pune,Furniture,Bookshelf,5,27637.19,5510.89
+2026-11-09,Hyderabad,Furniture,Bookshelf,4,22523.32,-727.0
+2026-11-09,Hyderabad,Office Supplies,Stapler,3,872.68,229.28
+2026-11-11,Bengaluru,Office Supplies,Notebook,5,713.25,232.86
+2026-11-12,Mumbai,Furniture,Office Chair,3,20836.94,1645.28
+2026-11-13,Nashik,Office Supplies,Printer Paper,1,406.7,76.83
+2026-11-13,Nashik,Office Supplies,Printer Paper,4,1719.06,190.78
+2026-11-13,Pune,Office Supplies,Pen Set,5,1167.59,302.31
+2026-11-14,Pune,Furniture,Office Chair,4,26089.72,2126.92
+2026-11-16,Chennai,Office Supplies,Printer Paper,1,411.43,103.64
+2026-11-16,Gurgaon,Furniture,Bookshelf,5,27776.5,4325.98
+2026-11-17,Chennai,Furniture,Desk,2,23154.27,2641.69
+2026-11-19,Chennai,Technology,Monitor,4,43460.18,6679.3
+2026-11-19,Delhi,Office Supplies,Stapler,4,1085.26,352.24
+2026-11-20,Bengaluru,Technology,Laptop,2,106935.43,18023.04
+2026-11-20,Chennai,Office Supplies,Notebook,3,415.88,54.33
+2026-11-20,Pune,Office Supplies,Notebook,4,540.83,79.8
+2026-11-23,Hyderabad,Furniture,Office Chair,5,34270.22,-2752.41
+2026-11-23,Mumbai,Office Supplies,Printer Paper,2,875.21,188.03
+2026-11-24,Bengaluru,Furniture,Desk,2,22839.29,134.05
+2026-11-24,Gurgaon,Furniture,Bookshelf,5,28912.87,4728.78
+2026-11-24,Nashik,Furniture,Desk,2,22357.3,4435.01
+2026-11-26,Delhi,Office Supplies,Printer Paper,2,888.02,114.29
+2026-11-28,Chennai,Furniture,Desk,5,56992.96,1540.33
+2026-11-28,Pune,Office Supplies,Stapler,1,286.73,65.67
+2026-11-29,Mumbai,Office Supplies,Stapler,1,270.24,50.24
+2026-11-30,Gurgaon,Furniture,Desk,2,22304.55,1101.17
+2026-11-30,Mumbai,Furniture,Bookshelf,3,17025.22,2117.42
+2026-12-02,Delhi,Technology,Monitor,4,47169.65,2758.63
+2026-12-02,Nashik,Office Supplies,Notebook,3,423.74,114.66
+2026-12-03,Chennai,Furniture,Desk,4,43668.59,5091.68
+2026-12-03,Chennai,Technology,Monitor,2,21933.22,2417.62
+2026-12-04,Hyderabad,Furniture,Office Chair,2,13160.56,-1094.97
+2026-12-04,Nashik,Technology,Monitor,5,59381.19,4397.57
+2026-12-06,Bengaluru,Technology,Laptop,4,212400.01,39836.33
+2026-12-06,Gurgaon,Furniture,Desk,2,23207.34,-133.32
+2026-12-06,Gurgaon,Technology,Laptop,3,153531.26,19174.82
+2026-12-06,Pune,Furniture,Bookshelf,5,28531.77,3035.18
+2026-12-07,Gurgaon,Office Supplies,Pen Set,2,492.38,52.08
+2026-12-07,Nashik,Furniture,Office Chair,2,13242.35,158.07
+2026-12-08,Nashik,Office Supplies,Notebook,2,287.97,78.95
+2026-12-10,Nashik,Furniture,Bookshelf,4,22579.82,-226.55
+2026-12-11,Bengaluru,Furniture,Bookshelf,3,17519.48,-855.12
+2026-12-11,Delhi,Technology,Monitor,3,33189.9,3540.01
+2026-12-12,Hyderabad,Technology,Smartphone,5,99749.94,15065.04
+2026-12-12,Mumbai,Furniture,Desk,5,54442.5,10437.39
+2026-12-12,Nashik,Furniture,Desk,5,54195.38,226.9
+2026-12-13,Chennai,Office Supplies,Printer Paper,4,1785.67,288.46
+2026-12-13,Mumbai,Furniture,Office Chair,3,20379.53,2010.27
+2026-12-15,Chennai,Office Supplies,Notebook,3,426.07,51.04
+2026-12-15,Mumbai,Furniture,Bookshelf,2,11635.0,972.87
+2026-12-15,Nashik,Office Supplies,Stapler,1,273.55,87.72
+2026-12-16,Mumbai,Office Supplies,Pen Set,5,1173.58,232.53
+2026-12-16,Pune,Office Supplies,Pen Set,4,941.15,173.49
+2026-12-17,Chennai,Technology,Smartphone,2,43565.6,8210.27
+2026-12-19,Gurgaon,Furniture,Bookshelf,1,5808.17,-381.22
+2026-12-19,Gurgaon,Technology,Monitor,5,59603.35,14737.27
+2026-12-19,Pune,Technology,Smartphone,3,60533.7,12155.38
+2026-12-21,Delhi,Furniture,Desk,1,11845.02,-648.71
+2026-12-23,Hyderabad,Furniture,Bookshelf,2,11003.98,-839.71
+2026-12-24,Nashik,Furniture,Office Chair,2,13336.67,-338.37
+2026-12-24,Pune,Office Supplies,Notebook,1,142.23,18.86
+2026-12-26,Delhi,Office Supplies,Printer Paper,4,1635.05,455.74
+2026-12-28,Chennai,Office Supplies,Pen Set,3,694.62,158.52
+2026-12-29,Bengaluru,Office Supplies,Stapler,3,891.22,211.68
+2026-12-29,Nashik,Furniture,Desk,1,11427.28,-1056.09
+2026-12-29,Nashik,Office Supplies,Notebook,3,409.04,112.33
